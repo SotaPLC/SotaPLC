@@ -1,0 +1,62 @@
+.sota-logiceditor {
+  position: relative;
+  width:  100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+.sota-le-field {
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='6' height='6'><rect x='5' y='5' width='2' height='2' fill='%23222840'/></svg>");
+  background-position: 6px 6px;
+  background-color: #0a0c10;
+}
+
+.sota-le-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.node-group { cursor: move; }
+.node-group:hover .node-body { filter: brightness(1.1); }
+.node-body { rx: 6; }
+.node-selected .node-body {
+  stroke: rgba(79,142,247,1) !important;
+  stroke-width: 1.5 !important;
+  filter: drop-shadow(0 0 8px rgba(79,142,247,0.4));
+}
+
+.sota-le-canvas path[data-comp] {
+  cursor: crosshair;
+  transition: r 0.1s;
+}
+
+.connection {
+  fill: none;
+  stroke-width: 2;
+  pointer-events: none;
+  opacity: 0.7;
+}
+.connection-temp {
+  fill: none;
+  stroke: rgba(79,142,247,1);
+  stroke-width: 2;
+  stroke-dasharray: 6 4;
+  pointer-events: none;
+  opacity: 0.6;
+  animation: sota-le-dash 1s linear infinite;
+}
+@keyframes sota-le-dash { to { stroke-dashoffset: -20; } }
+
+.sota-peer-edit { filter: drop-shadow(0 0 4px #4ea1ff) drop-shadow(0 0 2px #4ea1ff); }
+.sota-peer-tag {
+  position: fixed; z-index: 9999; pointer-events: none;
+  font: 11px/1.4 system-ui, sans-serif; background: #4ea1ff; color: #fff;
+  padding: 1px 6px; border-radius: 8px; white-space: nowrap;
+  box-shadow: 0 1px 4px rgba(0,0,0,.35);
+  animation: sota-peer-fade 2.6s ease-out forwards;
+}
+@keyframes sota-peer-fade { 0%,70% { opacity: 1; } 100% { opacity: 0; } }

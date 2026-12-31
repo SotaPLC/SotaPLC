@@ -1,0 +1,123 @@
+.sota-window {
+  position:    relative;
+  height:      100%;
+  background:  var(--sota-surface);
+  border-top:  1px solid var(--sota-border);
+  color:       var(--sota-fg);
+  font-family: var(--sota-font);
+  font-size:   var(--sota-font-size);
+  overflow:    hidden;
+}
+.sota-window-head {
+  height:        28px;
+  line-height:   20px;
+  padding:       4px 10px;
+  border-bottom: 1px solid var(--sota-border);
+  color:         var(--sota-fg-dim);
+  font-size:     11px;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  user-select:   none;
+}
+.sota-window-title { font-weight: 600; }
+.sota-window-count { margin-left: 6px; opacity: .7; }
+.sota-window-close {
+  float: right; cursor: pointer; font-size: 16px; line-height: 18px;
+  opacity: .6; transition: opacity .12s;
+}
+.sota-window-close:hover { opacity: 1; }
+.sota-window-body {
+  position: absolute; top: 29px; left: 0; right: 0; bottom: 0;
+  overflow: auto; padding: 6px;
+}
+.sota-window-closed .sota-window-body { display: none; }
+.sota-window-empty { opacity: .45; font-size: 12px; padding: 6px; }
+
+.sota-window-body-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(68px, 1fr));
+  gap: 6px;
+  align-content: start;
+}
+.sota-window-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 10px 4px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 4px;
+  cursor: grab;
+  user-select: none;
+  transition: background 0.1s, border-color 0.1s, transform 0.05s;
+}
+.sota-window-tile:hover {
+  background: rgba(79, 142, 247, 0.08);
+  border-color: rgba(79, 142, 247, 0.4);
+}
+.sota-window-tile:active,
+.sota-window-tile.dragging { cursor: grabbing; opacity: 0.5; transform: scale(0.96); }
+.sota-window-tile-icon {
+  font-size: 20px;
+  line-height: 1;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: rgba(180, 195, 215, 0.85);
+}
+.sota-window-tile-icon svg { width: 20px; height: 20px; }
+.sota-window-tile-label {
+  font-size: 10px;
+  text-align: center;
+  word-break: break-all;
+  color: rgba(180, 190, 205, 0.7);
+}
+
+.sota-window.sota-window-overlay {
+  position: fixed;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10000;
+  max-width: min(90vw, 460px);
+  width: 460px;
+  max-height: 85vh;
+  overflow: auto;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55), 0 0 0 100vmax rgba(0, 0, 0, 0.45);
+  border-radius: 8px;
+}
+.sota-window.sota-window-anchor {
+  position:   fixed;
+  z-index:    10000;
+  height:     auto;
+  width:      max-content;
+  max-width:  min(90vw, 320px);
+  max-height: min(70vh, 420px);
+  overflow:   hidden;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .35);
+  border-radius: 8px;
+}
+.sota-window-anchor .sota-window-body {
+  position:   static;
+  max-height: calc(min(70vh, 420px) - 29px);
+  overflow:   auto;
+}
+.sota-window-anchor.sota-window-closed { display: none; }
+
+.sota-wiz { display: table; width: 100%; border-collapse: collapse; }
+.sota-wiz-row { display: table-row; }
+.sota-wiz-row > label,
+.sota-wiz-row > .sota-wiz-in { display: table-cell; padding: 5px 6px; vertical-align: middle; }
+.sota-wiz-row > label { color: rgba(180,190,205,.8); font-size: 12px; white-space: nowrap; width: 1%; }
+.sota-wiz-in input, .sota-wiz-in select {
+  width: 100%; box-sizing: border-box; padding: 4px 6px; font-size: 12px;
+  background: rgba(20,26,36,.6); color: #d6deea;
+  border: 1px solid rgba(120,140,170,.3); border-radius: 4px;
+}
+.sota-wiz-actions { text-align: right; padding: 8px 6px 2px; }
+.sota-wiz-actions button {
+  padding: 5px 12px; font-size: 12px; margin-left: 6px; cursor: pointer;
+  border-radius: 4px; border: 1px solid rgba(120,140,170,.3);
+  background: rgba(40,50,66,.6); color: #d6deea;
+}
+.sota-wiz-actions button.sota-wiz-ok { background: rgba(79,142,247,.85); border-color: rgba(79,142,247,.9); color: #fff; }
+.sota-wiz-hint { padding: 2px 6px 6px; font-size: 11px; color: rgba(150,160,175,.6); }

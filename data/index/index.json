@@ -1,0 +1,101 @@
+{
+ "entities": [
+  {
+   "id": "0V2AS5Z0B5",
+   "name": "esp32",
+   "type": "framework",
+   "path": "data/0V2AS5Z0B5/",
+   "title": "esp32 — firmware for ESP32",
+   "platform": "esp32"
+  },
+  {
+   "id": "0XP3S6QJAK",
+   "name": "nodemcu32s",
+   "type": "framework",
+   "path": "data/0XP3S6QJAK/",
+   "title": "nodemcu32s — NodeMCU ESP-32S board",
+   "platform": "esp32",
+   "parent": "esp32"
+  },
+  {
+   "id": "0XRRDXPYYY",
+   "name": "wroom32",
+   "type": "framework",
+   "path": "data/0XRRDXPYYY/",
+   "title": "wroom32 — any board with an ESP32-WROOM-32 module",
+   "platform": "esp32",
+   "parent": "esp32"
+  },
+  {
+   "id": "0V29C09BK5",
+   "name": "parts",
+   "type": "repository",
+   "path": "data/0V29C09BK5/",
+   "title": "parts — the store of Sota SK boards"
+  },
+  {
+   "id": "0V2AS5DEAN",
+   "name": "adc",
+   "type": "component",
+   "path": "data/0V2AS5DEAN/",
+   "title": "adc — Analog input",
+   "platform": "esp32"
+  },
+  {
+   "id": "0V2AS66MFC",
+   "name": "pwm",
+   "type": "component",
+   "path": "data/0V2AS66MFC/",
+   "title": "pwm — PWM output: brightness, speed, level",
+   "platform": "esp32"
+  },
+  {
+   "id": "0V2AS6JMEA",
+   "name": "pid",
+   "type": "component",
+   "path": "data/0V2AS6JMEA/",
+   "title": "pid — PID controller",
+   "platform": "esp32"
+  },
+  {
+   "id": "0V9ZEGHK1Z",
+   "name": "schedule",
+   "type": "component",
+   "path": "data/0V9ZEGHK1Z/",
+   "title": "schedule — Schedule: actions by time of day",
+   "platform": "esp32"
+  },
+  {
+   "id": "0WMR7NZKNK",
+   "name": "ds18b20",
+   "type": "component",
+   "path": "data/0WMR7NZKNK/",
+   "title": "ds18b20 — DS18B20 temperature sensor, several on one wire",
+   "platform": "esp32"
+  },
+  {
+   "id": "0WX5023RQK",
+   "name": "pulse",
+   "type": "component",
+   "path": "data/0WX5023RQK/",
+   "title": "pulse — Pulse input: frequency and duty cycle",
+   "platform": "esp32"
+  },
+  {
+   "id": "0X1JMD0CJX",
+   "name": "apepump",
+   "type": "component",
+   "path": "data/0X1JMD0CJX/",
+   "title": "apepump — Termojet APE heating pump: speed and status",
+   "platform": "esp32"
+  },
+  {
+   "id": "0X1JMDRJ5X",
+   "name": "mq135gas",
+   "type": "component",
+   "path": "data/0X1JMDRJ5X/",
+   "title": "mq135gas — MQ-135 gas sensor",
+   "platform": "esp32"
+  }
+ ]
+}

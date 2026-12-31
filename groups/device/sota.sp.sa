@@ -1,0 +1,16 @@
+main null "sota" 0
+CLASS layer 19="ide" 2=4 3=4
+CLASS layer 19="desk" 2=12 3=4
+CLASS layer 19="setup" 2=36 3=4
+CLASS layer 19="button4" 2=6 3=18
+CLASS layer 19="hub5" 2=18 3=18 6="dot-up"
+CLASS layer 19="timer6" 2=25 3=18
+CLASS layer 19="timer6" 13=0 1="set"
+CLASS layer 19="timer6" 13=1 1="onTimer"
+CLASS layer 19="led7" 2=36 3=18
+CLASS layer 19="led7" 13=0 1="toggle"
+CLASS layer 19="dashboard" 2=25 3=8
+CLASS layer 19="scope_sota_ide-le-kontur" 4=46 5=28
+CLASS layer 19="comment1" 2=1 3=32 4=142 5=88
+CLASS layer 19="comment1" 20="comment"
+CLASS layer 19="comment1" 1="doc" 23="note-1stblink.md"

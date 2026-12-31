@@ -1,0 +1,13 @@
+# Placement of the part headers.
+[sections:sota_hdr]
+entries:
+    .hdr
+
+[scheme:sota_hdr]
+entries:
+    sota_hdr -> flash_rodata
+
+[mapping:sota_hdr]
+archive: libsota.a
+entries:
+    * (sota_hdr)

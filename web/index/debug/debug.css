@@ -1,0 +1,11 @@
+.sota-dbg-bus { width: 100%; height: 100%; box-sizing: border-box; padding: 1px 3px; overflow: hidden; align-self: stretch;
+  font: 9px ui-monospace, monospace; line-height: 11px; color: var(--text); pointer-events: none; }
+.sota-dbg-bus p { margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sota-dbg-bus p.none { color: var(--text-3); }
+.sota-dbg-bus .who { color: var(--text-2); }
+.sota-dbg-bus .mark { color: var(--text-3); }
+.sota-dbg-bus p[data-kind="call"] .pt { color: var(--accent-2); }
+.sota-dbg-bus p[data-kind="event"] .pt { color: var(--ok); }
+.sota-dbg-bus .val { font-weight: 600; }
+.sota-dbg-bus .n { color: var(--text-3); }
+.sota-dbg-bus[data-state="old"], .sota-dbg-bus[data-state="old"] span { color: var(--text-3) !important; }

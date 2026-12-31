@@ -1,0 +1,62 @@
+main null "sotaos" 1
+CHANGE #0 0="SotaOS" 2=1 3=1500 4=false 6=3 7=3 8=8 9=2
+CLASS col 1=800
+CLASS col 1=170 2=170 3=170
+CLASS row 1=552
+CLASS row 1=18 2=18 3=18
+CLASS row 1=14 2=14 3=14
+CLASS row 1=16 2=16 3=16
+CLASS cell 1=0 2=0 3=2
+CLASS cell 1=0 2=1 4=3
+CLASS cell 1=1 2=1
+CLASS cell 1=1 2=2
+CLASS cell 1=1 2=3
+CLASS grid 0="desk" 1="body" 2="absolute" 3=0
+CLASS col 0=#12 1=800
+CLASS row 0=#12 1=600
+CLASS cell 0=#12 1=0 2=0
+CLASS grid 0="sbtray-l" 1="sbtray" 2="relative" 3=1
+CLASS col 0=#16 1=32 2=32 3=32
+CLASS col 0=#16 1=30 2=30 3=30
+CLASS col 0=#16 1=50 2=50 3=50
+CLASS row 0=#16 1=40 2=40 3=40
+CLASS cell 0=#16 1=0 2=0
+CLASS cell 0=#16 1=1 2=0 5="sysview"
+CLASS cell 0=#16 1=2 2=0
+CLASS click 0=#8 1="@protect_open" 2="hide"
+CLASS tiles 0=#7
+CLASS windows
+CLASS cond
+CLASS go 0="/login/"
+CLASS label 0=#9 1="Sota OS" 2="osn"
+CLASS label 0=#10 1="" 2="osv"
+CLASS label 0=#11 1="@board" 2="osb"
+CLASS wall 0=#15
+CLASS netmenu 0=#21
+CLASS sysview 0=#22 1="tray"
+CLASS clock 0=#23 2=true
+WIRE l #0 .0 #28 .0
+WIRE v #0 .0 #25 .1
+WIRE v #0 .1 #27 .0
+WIRE v #0 .2 #30 .1
+WIRE v #0 .3 #33 .2
+WIRE v #0 .4 #33 .3
+WIRE v #0 .5 #33 .4
+WIRE v #0 .6 #33 .5
+WIRE v #0 .7 #33 .6
+WIRE l #0 .1 #35 .0
+WIRE l #0 .2 #34 .0
+WIRE l #24 .0 #28 .0
+WIRE l #25 .0 #26 .0
+WIRE l #27 .0 #24 .64
+CHANGE #49 2="btn warnbtn"
+WIRE l #27 .1 #24 .64
+CHANGE #50 2="hide"
+WIRE v #33 .7 #0 .0
+WIRE v #33 .8 #0 .1
+WIRE l #33 .0 #0 .1
+WIRE l #33 .1 #0 .2
+WIRE l #34 .0 #26 .0
+CHANGE #8 4=2
+CLASS cell 1=0 2=3
+CLASS label 0=#56 1="Copyright © 2027 Sota SK · [Про безпеку](https://sotask.life/safety/)" 2="rights"

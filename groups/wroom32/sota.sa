@@ -1,0 +1,14 @@
+main null "sota" 0
+CLASS esp8266 0="ide"
+CLASS esp8266 0="desk"
+CLASS esp8266 0="setup"
+CLASS button 0=0 4=true 5=true
+CLASS hub 0=2 1=1
+CLASS timer 0=500 1=true
+CLASS led 0=-1
+CLASS web 0="dashboard"
+WIRE l #4 .2 #5 .0
+WIRE l #8 .0 #5 .1
+WIRE l #5 .0 #6 .3
+WIRE l #6 .0 #7 .2
+WIRE v #8 .1 #6 .0

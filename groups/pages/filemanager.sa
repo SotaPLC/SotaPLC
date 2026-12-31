@@ -1,0 +1,6 @@
+main null "filemanager" 1
+CHANGE #0 0="Файли — Sota SK" 1="Файли" 10="folder"
+CLASS col 1=1200 2=300
+CLASS row 1=760 2=420
+CLASS cell 1=0 2=0
+CLASS filemanager 0=#3 1="/~/files/" 4=400000

@@ -1,0 +1,6 @@
+.sota-dbg-slider { width: 100%; height: 100%; box-sizing: border-box; display: flex; align-items: center; gap: 3px; padding: 0 3px;
+  font: 600 10px system-ui, sans-serif; line-height: 1; color: var(--text); white-space: nowrap; }
+.sota-dbg-slider input { flex: 1; min-width: 0; height: 12px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+.sota-dbg-slider b { min-width: 18px; text-align: right; color: var(--ok); }
+.sota-dbg-slider[data-state="bad"] b { color: var(--danger); }
+.sota-dbg-slider[data-state="bad"] input { accent-color: var(--danger); }

@@ -1,0 +1,35 @@
+.choice{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);align-self:center;min-height:30px;max-height:44px;border:1px solid var(--border-2);border-radius:var(--radius,4px);overflow:hidden;background:none}
+.choice-btn{min-width:0;padding:0 12px;border:0;border-left:1px solid var(--border-2);background:none;color:var(--text-2);font:inherit;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;outline:0}
+.choice-btn:first-child{border-left:0}
+.choice-btn:hover{background:var(--hover)}
+.choice-btn.on{background:var(--hover);color:var(--text);box-shadow:inset 0 -2px 0 var(--ok,#2faa5a);cursor:default}
+.choice.hide{display:none}
+.choice.cards{grid-auto-flow:row;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;align-content:start;width:calc(100% - 8px);margin:4px;max-height:none;border:0;overflow:visible}
+.choice.cards.hide{display:none}
+.choice.cards .choice-btn{position:relative;display:flex;flex-direction:column;gap:3px;overflow:visible;padding:12px 40px 12px 16px;border:1px solid var(--border-2);border-radius:6px;text-align:left;white-space:normal;line-height:1.35;transition:border-color .2s}
+.choice.cards .choice-btn b{font-size:16px;font-weight:600;color:var(--text)}
+.choice.cards .choice-btn.on{border-color:var(--accent);background:none;box-shadow:inset 0 0 0 1px var(--accent)}
+.choice.cards .choice-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.choice-tick{position:absolute;right:14px;top:50%;width:18px;height:18px;margin-top:-9px;color:var(--accent)}
+.choice-tick path{stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .35s}
+.choice-btn.on .choice-tick path{stroke-dashoffset:0}
+.choice.tabs{display:flex;gap:28px;height:100%;max-height:none;align-self:stretch;border:0;border-bottom:1px solid var(--border);border-radius:0;overflow:auto hidden;scrollbar-width:none}
+.choice.tabs.hide{display:none}
+.choice.tabs .choice-btn{flex:none;padding:0;border:0;font-size:14px;overflow:visible}
+.choice.tabs .choice-btn:hover{background:none;color:var(--text)}
+.choice.tabs .choice-btn.on{background:none}
+@media(max-width:899px){.choice.tabs{gap:20px}}
+.sota-grid-host:has(>.sota-grid-cell>.choice.tabs)>.sota-grid-cell{
+ &>.h{overflow:visible;white-space:nowrap;margin:0;padding:0;border:0;align-items:flex-start;font:600 11px/1.2 ui-monospace,monospace;letter-spacing:.14em;color:var(--text-2)}
+ &>.list,&>.tree{margin:0;padding:0;border:0;border-radius:0}
+ &>.list .row{padding:9px 0;border-bottom:1px solid var(--border);color:var(--text-2)}
+ &>.list .row:hover{background:none;color:var(--text)}
+ &>.list .row.on{background:none;border-bottom-color:var(--text-2);color:var(--text)}
+ &>.list .row>:last-child:not(:first-child){color:var(--text)}
+ &>.list .row.muted{border:0;cursor:default}
+ &>.btn{flex:none;align-self:flex-start;margin:0;padding:8px 18px}
+ &>.btn:disabled{background:none;border-color:var(--border);color:var(--text-3);cursor:default}
+ &>input.inp{align-self:stretch;margin:0}
+ &>.choice:not(.tabs){flex:none;align-self:flex-start;height:38px;margin:0}
+ &>.agree{margin-left:0;margin-right:0;padding-left:0;flex:none}
+}

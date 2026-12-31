@@ -1,0 +1,38 @@
+.sota-statusbar {
+  display:     flex;
+  align-items: center;
+  width:       100%;
+  height:      100%;
+  padding:     0 calc(2 * var(--sota-grid));
+  gap:         calc(2 * var(--sota-grid));
+  background:  var(--sota-surface);
+  border-top:  1px solid var(--sota-border);
+  color:       var(--sota-fg-dim);
+  font-size:   11px;
+  white-space: nowrap;
+  overflow:    hidden;
+  box-sizing:  border-box;
+}
+
+.sota-sb-left   { display: flex; align-items: center; gap: var(--sota-grid); }
+.sota-sb-center { flex: 0 0 auto; }
+.sota-sb-right  { margin-left: auto; text-align: right; opacity: 0.7; font-size: 10px; }
+
+.sota-sb-text b { color: var(--sota-fg); font-weight: 600; }
+
+.sota-sb-btn {
+  display:     inline-flex;
+  align-items: center;
+  gap:         4px;
+  height:      100%;
+  padding:     0 4px;
+  background:  none;
+  border:      none;
+  color:       var(--sota-fg-dim);
+  cursor:      pointer;
+  font:        inherit;
+  line-height: 1;
+  transition:  color 0.12s ease;
+}
+.sota-sb-btn:hover { color: var(--sota-accent); }
+.sota-sb-btn > svg { display: block; width: 14px; height: 14px; }

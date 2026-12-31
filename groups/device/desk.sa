@@ -1,0 +1,53 @@
+main null "desk" 0
+CLASS login
+CLASS apps
+CLASS web 0="login"
+CLASS web 0="sotaos"
+WIRE v #3 .1 #1 .0
+WIRE v #3 .2 #1 .1
+WIRE l #3 .0 #1 .0
+WIRE l #1 .0 #3 .8
+WIRE l #1 .1 #3 .9
+WIRE l #1 .3 #3 .10
+WIRE v #1 .2 #3 .9
+WIRE l #1 .4 #3 .11
+WIRE l #4 .0 #1 .1
+WIRE l #1 .2 #4 .8
+WIRE v #2 .0 #4 .9
+WIRE v #1 .2 #4 .10
+WIRE v #2 .1 #4 .11
+CLASS wifi
+WIRE v #4 .1 #18 .0
+WIRE v #4 .2 #18 .1
+WIRE l #4 .1 #18 .0
+WIRE l #4 .2 #18 .1
+WIRE v #18 .2 #4 .12
+WIRE v #18 .3 #4 .13
+WIRE v #18 .4 #4 .14
+WIRE v #18 .6 #4 .15
+WIRE v #18 .7 #4 .16
+CLASS rtc
+WIRE l #28 .0 #4 .9
+WIRE v #3 .3 #1 .3
+WIRE l #3 .1 #1 .2
+WIRE v #3 .4 #1 .4
+WIRE l #1 .5 #3 .12
+WIRE l #1 .6 #3 .13
+WIRE l #1 .7 #3 .14
+WIRE l #1 .8 #3 .15
+WIRE v #1 .5 #3 .10
+WIRE v #3 .5 #18 .0
+WIRE v #3 .6 #18 .1
+WIRE l #3 .2 #18 .0
+WIRE l #3 .3 #18 .1
+WIRE v #18 .2 #3 .11
+WIRE v #18 .3 #3 .12
+WIRE v #18 .4 #3 .13
+WIRE v #18 .6 #3 .14
+WIRE v #18 .7 #3 .15
+WIRE v #18 .8 #3 .16
+CLASS web 0="filemanager"
+CLASS sysinfo
+CLASS web 0="system"
+WIRE v #49 .0 #50 .9
+WIRE l #49 .0 #4 .10

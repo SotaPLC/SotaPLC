@@ -1,0 +1,18 @@
+main null "dashboard" 1
+CHANGE #0 0="Dashboard" 1="Dashboard" 7=1 8=0 9=1
+CLASS col 1=12 2=12 3=12
+CLASS col 1=460 3=460
+CLASS col 1=12 2=12
+CLASS row 1=8 2=8 3=8
+CLASS row 1=44 2=44 3=44
+CLASS row 1=36 2=36 3=36
+CLASS row 1=44 2=44 3=44
+CLASS row 1=8 2=8
+CLASS cell 1=1 2=1
+CLASS cell 1=1 2=2
+CLASS cell 1=1 2=3
+CLASS switch 0=#9 1=true 3="Blinking"
+CLASS label 0=#10 1="Blink period, ms" 2="tag"
+CLASS slider 0=#11 1=500 2=100 3=2000
+WIRE l #12 .0 #0 .0
+WIRE v #14 .1 #0 .0

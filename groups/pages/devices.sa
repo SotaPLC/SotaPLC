@@ -1,0 +1,22 @@
+main null "devices" 1
+CHANGE #0 0="Пристрої — Sota SK" 1="Пристрої" 3=2000 4=false 6=3 7=6 8=4 9=4
+CLASS col 1=12 2=12 3=12
+CLASS col 1=440
+CLASS col 1=12 2=12 3=12
+CLASS row 1=12 2=12 3=12
+CLASS row 1=360 2=200
+CLASS row 1=12 2=12 3=12
+CLASS cell 1=1 2=1
+CLASS devscan 0=#7
+WIRE v #0 .2 #8 .2
+WIRE v #0 .0 #8 .3
+WIRE v #0 .25 #8 .4
+WIRE l #0 .2 #8 .0
+WIRE l #0 .0 #8 .1
+WIRE l #0 .1 #8 .2
+WIRE v #8 .5 #0 .0
+WIRE v #8 .6 #0 .1
+WIRE v #8 .7 #0 .2
+WIRE l #8 .0 #0 .0
+WIRE l #8 .1 #0 .4
+WIRE l #8 .2 #0 .1

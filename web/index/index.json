@@ -1,0 +1,729 @@
+{
+ "entities": [
+  {
+   "id": "main",
+   "type": "component",
+   "name": "main",
+   "platform": "web",
+   "path": "index/main/"
+  },
+  {
+   "id": "toolbar",
+   "type": "component",
+   "name": "toolbar",
+   "platform": "web",
+   "path": "index/toolbar/"
+  },
+  {
+   "id": "segment",
+   "type": "component",
+   "name": "segment",
+   "platform": "web",
+   "path": "index/segment/"
+  },
+  {
+   "id": "divider",
+   "type": "component",
+   "name": "divider",
+   "platform": "web",
+   "path": "index/divider/"
+  },
+  {
+   "id": "iconbutton",
+   "type": "component",
+   "name": "iconbutton",
+   "platform": "web",
+   "path": "index/iconbutton/"
+  },
+  {
+   "id": "statusbar",
+   "type": "component",
+   "name": "statusbar",
+   "platform": "web",
+   "path": "index/statusbar/"
+  },
+  {
+   "id": "console",
+   "type": "component",
+   "name": "console",
+   "platform": "web",
+   "path": "index/console/"
+  },
+  {
+   "id": "editor",
+   "type": "component",
+   "name": "editor",
+   "platform": "web",
+   "path": "index/editor/"
+  },
+  {
+   "id": "window",
+   "type": "component",
+   "name": "window",
+   "platform": "web",
+   "path": "index/window/"
+  },
+  {
+   "id": "palette",
+   "type": "component",
+   "name": "palette",
+   "platform": "web",
+   "path": "index/palette/"
+  },
+  {
+   "id": "inspector",
+   "type": "component",
+   "name": "inspector",
+   "platform": "web",
+   "path": "index/inspector/"
+  },
+  {
+   "id": "canvasgrid",
+   "type": "component",
+   "name": "canvasgrid",
+   "platform": "web",
+   "path": "index/canvasgrid/"
+  },
+  {
+   "id": "logiceditor",
+   "type": "component",
+   "name": "logiceditor",
+   "platform": "web",
+   "path": "index/logiceditor/"
+  },
+  {
+   "id": "grid",
+   "type": "component",
+   "name": "grid",
+   "platform": "web",
+   "path": "index/grid/"
+  },
+  {
+   "id": "box",
+   "type": "component",
+   "name": "box",
+   "platform": "web",
+   "path": "index/box/"
+  },
+  {
+   "id": "label",
+   "type": "component",
+   "name": "label",
+   "platform": "web",
+   "path": "index/label/"
+  },
+  {
+   "id": "input",
+   "type": "component",
+   "name": "input",
+   "platform": "web",
+   "path": "index/input/"
+  },
+  {
+   "id": "click",
+   "type": "component",
+   "name": "click",
+   "platform": "web",
+   "path": "index/click/"
+  },
+  {
+   "id": "select",
+   "type": "component",
+   "name": "select",
+   "platform": "web",
+   "path": "index/select/"
+  },
+  {
+   "id": "clock",
+   "type": "component",
+   "name": "clock",
+   "platform": "web",
+   "path": "index/clock/"
+  },
+  {
+   "id": "mark",
+   "type": "component",
+   "name": "mark",
+   "platform": "web",
+   "path": "index/mark/"
+  },
+  {
+   "id": "go",
+   "type": "component",
+   "name": "go",
+   "platform": "web",
+   "path": "index/go/"
+  },
+  {
+   "id": "cond",
+   "type": "component",
+   "name": "cond",
+   "platform": "web",
+   "path": "index/cond/"
+  },
+  {
+   "id": "list",
+   "type": "component",
+   "name": "list",
+   "platform": "web",
+   "path": "index/list/"
+  },
+  {
+   "id": "level",
+   "type": "component",
+   "name": "level",
+   "platform": "web",
+   "path": "index/level/"
+  },
+  {
+   "id": "map",
+   "type": "component",
+   "name": "map",
+   "platform": "web",
+   "path": "index/map/"
+  },
+  {
+   "id": "tiles",
+   "type": "component",
+   "name": "tiles",
+   "platform": "web",
+   "path": "index/tiles/"
+  },
+  {
+   "id": "windows",
+   "type": "component",
+   "name": "windows",
+   "platform": "web",
+   "path": "index/windows/"
+  },
+  {
+   "id": "slider",
+   "type": "component",
+   "name": "slider",
+   "platform": "web",
+   "path": "index/slider/"
+  },
+  {
+   "id": "switch",
+   "type": "component",
+   "name": "switch",
+   "platform": "web",
+   "path": "index/switch/"
+  },
+  {
+   "id": "lamp",
+   "type": "component",
+   "name": "lamp",
+   "platform": "web",
+   "path": "index/lamp/"
+  },
+  {
+   "id": "chart",
+   "type": "component",
+   "name": "chart",
+   "platform": "web",
+   "path": "index/chart/"
+  },
+  {
+   "id": "tree",
+   "type": "component",
+   "name": "tree",
+   "platform": "web",
+   "path": "index/tree/"
+  },
+  {
+   "id": "circuit",
+   "type": "component",
+   "name": "circuit",
+   "platform": "web",
+   "path": "index/circuit/"
+  },
+  {
+   "id": "wall",
+   "type": "component",
+   "name": "wall",
+   "platform": "web",
+   "path": "index/wall/"
+  },
+  {
+   "id": "repo",
+   "type": "component",
+   "name": "repo",
+   "platform": "web",
+   "path": "index/repo/"
+  },
+  {
+   "id": "sheet",
+   "type": "component",
+   "name": "sheet",
+   "platform": "web",
+   "path": "index/sheet/"
+  },
+  {
+   "id": "video",
+   "type": "component",
+   "name": "video",
+   "platform": "web",
+   "path": "index/video/"
+  },
+  {
+   "id": "joystick",
+   "type": "component",
+   "name": "joystick",
+   "platform": "web",
+   "path": "index/joystick/"
+  },
+  {
+   "id": "search",
+   "type": "component",
+   "name": "search",
+   "platform": "web",
+   "path": "index/search/"
+  },
+  {
+   "id": "liquid",
+   "type": "component",
+   "name": "liquid",
+   "platform": "web",
+   "path": "index/liquid/"
+  },
+  {
+   "id": "netmenu",
+   "type": "component",
+   "name": "netmenu",
+   "platform": "web",
+   "path": "index/netmenu/"
+  },
+  {
+   "id": "devscan",
+   "type": "component",
+   "name": "devscan",
+   "platform": "web",
+   "path": "index/devscan/"
+  },
+  {
+   "id": "rows",
+   "type": "component",
+   "name": "rows",
+   "platform": "web",
+   "path": "index/rows/"
+  },
+  {
+   "id": "choice",
+   "type": "component",
+   "name": "choice",
+   "platform": "web",
+   "path": "index/choice/"
+  },
+  {
+   "id": "feed",
+   "type": "component",
+   "name": "feed",
+   "platform": "web",
+   "path": "index/feed/"
+  },
+  {
+   "id": "flash",
+   "type": "component",
+   "name": "flash",
+   "platform": "web",
+   "path": "index/flash/"
+  },
+  {
+   "id": "reader",
+   "type": "component",
+   "name": "reader",
+   "platform": "web",
+   "path": "index/reader/"
+  },
+  {
+   "id": "filemanager",
+   "type": "component",
+   "name": "filemanager",
+   "platform": "web",
+   "path": "index/filemanager/"
+  },
+  {
+   "id": "entitymap",
+   "type": "component",
+   "name": "entitymap",
+   "platform": "web",
+   "path": "index/entitymap/"
+  },
+  {
+   "id": "pinout",
+   "type": "component",
+   "name": "pinout",
+   "platform": "web",
+   "path": "index/pinout/"
+  },
+  {
+   "id": "agree",
+   "type": "component",
+   "name": "agree",
+   "platform": "web",
+   "path": "index/agree/"
+  },
+  {
+   "id": "sysview",
+   "type": "component",
+   "name": "sysview",
+   "platform": "web",
+   "path": "index/sysview/"
+  },
+  {
+   "id": "profile",
+   "type": "component",
+   "name": "profile",
+   "platform": "web",
+   "path": "index/profile/"
+  },
+  {
+   "id": "canvasbutton",
+   "type": "component",
+   "name": "canvasbutton",
+   "platform": "web",
+   "path": "index/canvasbutton/"
+  },
+  {
+   "id": "canvasslider",
+   "type": "component",
+   "name": "canvasslider",
+   "platform": "web",
+   "path": "index/canvasslider/"
+  },
+  {
+   "id": "canvasswitch",
+   "type": "component",
+   "name": "canvasswitch",
+   "platform": "web",
+   "path": "index/canvasswitch/"
+  },
+  {
+   "id": "canvasjoystick",
+   "type": "component",
+   "name": "canvasjoystick",
+   "platform": "web",
+   "path": "index/canvasjoystick/"
+  },
+  {
+   "id": "canvasinput",
+   "type": "component",
+   "name": "canvasinput",
+   "platform": "web",
+   "path": "index/canvasinput/"
+  },
+  {
+   "id": "canvaslamp",
+   "type": "component",
+   "name": "canvaslamp",
+   "platform": "web",
+   "path": "index/canvaslamp/"
+  },
+  {
+   "id": "monitor",
+   "type": "component",
+   "name": "monitor",
+   "platform": "web",
+   "path": "index/monitor/"
+  },
+  {
+   "id": "canvaschart",
+   "type": "component",
+   "name": "canvaschart",
+   "platform": "web",
+   "path": "index/canvaschart/"
+  },
+  {
+   "id": "debug",
+   "type": "component",
+   "name": "debug",
+   "platform": "web",
+   "path": "index/debug/"
+  },
+  {
+   "id": "comment",
+   "type": "component",
+   "name": "comment",
+   "platform": "web",
+   "path": "index/comment/"
+  },
+  {
+   "id": "web3d",
+   "type": "component",
+   "name": "web3d",
+   "platform": "web",
+   "path": "index/web3d/",
+   "sub": "web",
+   "shop": 1
+  },
+  {
+   "id": "gis",
+   "type": "component",
+   "name": "gis",
+   "platform": "web",
+   "path": "index/gis/",
+   "sub": "web",
+   "shop": 1
+  },
+  {
+   "id": "mnemo",
+   "type": "component",
+   "name": "mnemo",
+   "platform": "web",
+   "path": "index/mnemo/",
+   "sub": "web",
+   "shop": 1
+  },
+  {
+   "id": "eink",
+   "type": "component",
+   "name": "eink",
+   "platform": "web",
+   "path": "index/eink/",
+   "sub": "esp8266",
+   "shop": 1
+  },
+  {
+   "id": "led",
+   "type": "component",
+   "name": "led",
+   "path": "index/led/"
+  },
+  {
+   "id": "rtc",
+   "type": "component",
+   "name": "rtc",
+   "path": "index/rtc/"
+  },
+  {
+   "id": "schedule",
+   "type": "component",
+   "name": "schedule",
+   "path": "index/schedule/"
+  },
+  {
+   "id": "service",
+   "type": "component",
+   "name": "service",
+   "path": "index/service/"
+  },
+  {
+   "id": "resource",
+   "type": "component",
+   "name": "resource",
+   "path": "index/resource/"
+  },
+  {
+   "id": "button",
+   "type": "component",
+   "name": "button",
+   "path": "index/button/"
+  },
+  {
+   "id": "adc",
+   "type": "component",
+   "name": "adc",
+   "path": "index/adc/"
+  },
+  {
+   "id": "mq135gas",
+   "type": "component",
+   "name": "mq135gas",
+   "path": "index/mq135gas/"
+  },
+  {
+   "id": "apepump",
+   "type": "component",
+   "name": "apepump",
+   "path": "index/apepump/"
+  },
+  {
+   "id": "wifi",
+   "type": "component",
+   "name": "wifi",
+   "path": "index/wifi/"
+  },
+  {
+   "id": "fs",
+   "type": "component",
+   "name": "fs",
+   "path": "index/fs/"
+  },
+  {
+   "id": "roles",
+   "type": "component",
+   "name": "roles",
+   "path": "index/roles/"
+  },
+  {
+   "id": "login",
+   "type": "component",
+   "name": "login",
+   "path": "index/login/"
+  },
+  {
+   "id": "timer",
+   "type": "component",
+   "name": "timer",
+   "path": "index/timer/"
+  },
+  {
+   "id": "web",
+   "type": "component",
+   "name": "web",
+   "path": "index/web/"
+  },
+  {
+   "id": "users",
+   "type": "component",
+   "name": "users",
+   "path": "index/users/"
+  },
+  {
+   "id": "apps",
+   "type": "component",
+   "name": "apps",
+   "path": "index/apps/"
+  },
+  {
+   "id": "gpio",
+   "type": "component",
+   "name": "gpio",
+   "path": "index/gpio/"
+  },
+  {
+   "id": "pwm",
+   "type": "component",
+   "name": "pwm",
+   "path": "index/pwm/"
+  },
+  {
+   "id": "teleport",
+   "type": "component",
+   "name": "teleport",
+   "path": "index/teleport/"
+  },
+  {
+   "id": "esp8266",
+   "type": "component",
+   "name": "esp8266",
+   "path": "index/esp8266/"
+  },
+  {
+   "id": "devices",
+   "type": "component",
+   "name": "devices",
+   "path": "index/devices/"
+  },
+  {
+   "id": "loader",
+   "type": "component",
+   "name": "loader",
+   "path": "index/loader/"
+  },
+  {
+   "id": "pid",
+   "type": "component",
+   "name": "pid",
+   "path": "index/pid/"
+  },
+  {
+   "id": "memory",
+   "type": "component",
+   "name": "memory",
+   "path": "index/memory/"
+  },
+  {
+   "id": "hub",
+   "type": "component",
+   "name": "hub",
+   "path": "index/hub/"
+  },
+  {
+   "id": "power",
+   "type": "component",
+   "name": "power",
+   "path": "index/power/"
+  },
+  {
+   "id": "epd",
+   "type": "component",
+   "name": "epd",
+   "path": "index/epd/"
+  },
+  {
+   "id": "ds18b20",
+   "type": "component",
+   "name": "ds18b20",
+   "path": "index/ds18b20/"
+  },
+  {
+   "id": "pulse",
+   "type": "component",
+   "name": "pulse",
+   "path": "index/pulse/"
+  },
+  {
+   "id": "blinker",
+   "type": "component",
+   "name": "blinker",
+   "path": "index/blinker/"
+  },
+  {
+   "id": "tickcell",
+   "type": "component",
+   "name": "tickcell",
+   "path": "index/tickcell/"
+  },
+  {
+   "id": "nestcell",
+   "type": "component",
+   "name": "nestcell",
+   "path": "index/nestcell/"
+  },
+  {
+   "id": "sysinfo",
+   "type": "component",
+   "name": "sysinfo",
+   "path": "index/sysinfo/"
+  },
+  {
+   "id": "auth",
+   "type": "component",
+   "name": "auth",
+   "path": "index/auth/"
+  },
+  {
+   "id": "desktop",
+   "type": "component",
+   "name": "desktop",
+   "path": "index/desktop/"
+  },
+  {
+   "id": "link",
+   "type": "component",
+   "name": "link",
+   "path": "index/link/"
+  },
+  {
+   "id": "net",
+   "type": "component",
+   "name": "net",
+   "path": "index/net/"
+  },
+  {
+   "id": "web",
+   "type": "component",
+   "name": "web",
+   "path": "index/web/"
+  },
+  {
+   "id": "esp8266",
+   "type": "component",
+   "name": "esp8266",
+   "path": "index/esp8266/"
+  }
+ ],
+ "cubes": "/page/cubes.js"
+}

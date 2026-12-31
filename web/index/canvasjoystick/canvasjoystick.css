@@ -1,0 +1,9 @@
+.sota-dbg-joy { position: relative; flex: none; height: 100%; aspect-ratio: 1; max-width: 100%; box-sizing: border-box; border: 1px solid var(--border-2); border-radius: 50%;
+  background: var(--surface-2); cursor: grab; touch-action: none; user-select: none; }
+.sota-dbg-joy::before, .sota-dbg-joy::after { content: ""; position: absolute; background: var(--border-2); pointer-events: none; }
+.sota-dbg-joy::before { left: 50%; top: 15%; bottom: 15%; width: 1px; }
+.sota-dbg-joy::after { top: 50%; left: 15%; right: 15%; height: 1px; }
+.sota-dbg-joy i { position: absolute; left: 50%; top: 50%; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; background: var(--accent); pointer-events: none; z-index: 1; }
+.sota-dbg-joy[data-held] { cursor: grabbing; border-color: var(--accent); }
+.sota-dbg-joy[data-state="bad"] { background: var(--danger-weak); border-color: var(--danger); }
+.sota-dbg-joy[data-state="bad"] i { background: var(--danger); }

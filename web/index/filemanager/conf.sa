@@ -1,0 +1,27 @@
+main null "filemanager" 1
+CLASS 86 0="filemanager" 2="web" 3="UI"
+CLASS 87 0="filemanager.js"
+CLASS 87 0="filemanager.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="path" 1="/~/files/"
+CLASS 89 0="view" 1="list"
+CLASS 89 0="cls" 1=""
+CLASS 89 0="room" 1=0
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="refresh" 2="fn"
+CLASS 88 0="T" 1="path" 2="var"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #13 .0
+CLASS 92 0="id" 1=18
+WIRE l #13 .0 #14 .0
+CLASS 92 0="T" 2="["
+WIRE l #13 .0 #15 .0
+CLASS 92 1="path"
+WIRE l #15 .0 #16 .0
+CLASS 92 0="B" 2="["
+WIRE l #13 .0 #17 .0
+CLASS 92 0="V" 2="["
+WIRE l #13 .0 #18 .0
+CLASS 92 0="extra" 1=true
+WIRE l #13 .0 #19 .0

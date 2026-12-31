@@ -1,0 +1,5 @@
+.sota-dbg-lamp { flex: none; width: 18px; height: 18px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.sota-dbg-lamp i { width: 10px; height: 10px; border-radius: 50%; background: var(--text-3); }
+[data-theme="light"] .sota-dbg-lamp i { background: var(--border-2); }
+.sota-dbg-lamp[aria-checked="true"] i { background: var(--ok); }
+.sota-dbg-lamp[data-state="old"] { opacity: .45; }

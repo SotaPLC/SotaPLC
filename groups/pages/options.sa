@@ -1,0 +1,252 @@
+main null "options" 1
+CHANGE #0 0="Налаштування — Sota SK" 3=2000 4=false 6=7 7=8 8=8 9=8
+CLASS col 1=28 2=28 3=28
+CLASS col 1=116 2=116 3=116
+CLASS col 1=214 2=214 3=214
+CLASS col 1=56 2=56 3=56
+CLASS col 1=1 2=1 3=1
+CLASS col 1=55 2=55 3=55
+CLASS col 1=108 2=108 3=108
+CLASS col 1=300 2=180
+CLASS col 1=28 2=28 3=28
+CLASS row 1=48 2=48 3=48
+CLASS row 1=26 2=26 3=26
+CLASS row 1=340 2=340 3=340
+CLASS row 1=340 2=340 3=340
+CLASS row 1=26 2=26 3=26
+CLASS row 1=117 2=117 3=117
+CLASS row 1=14 2=14 3=14
+CLASS row 1=62 2=62 3=62
+CLASS row 1=26 2=26 3=26
+CLASS row 1=50 2=50 3=50
+CLASS row 1=50 2=50 3=50
+CLASS row 1=50 2=50 3=50
+CLASS row 1=0 2=0 3=0
+CLASS row 1=46 2=46 3=46
+CLASS row 1=260 2=12
+CLASS row 1=26 2=26 3=26
+CLASS row 1=80 2=80 3=80
+CLASS row 1=14 2=14 3=14
+CLASS row 1=50 2=50 3=50
+CLASS row 1=46 2=46 3=46
+CLASS row 1=40 2=24
+CLASS row 1=26 2=26 3=26
+CLASS row 1=130 2=130 3=130
+CLASS row 1=1 2=0
+CLASS cell 1=1 2=0 3=7
+CLASS cell 1=1 2=2 3=7 5="profile#me"
+CLASS cell 1=1 2=3 3=7 5="#net"
+CLASS cell 1=1 2=4 3=2 5="#users"
+CLASS cell 1=1 2=5 3=2 5="#users"
+CLASS cell 1=1 2=7 5="#users"
+CLASS cell 1=2 2=7 5="#users"
+CLASS cell 1=1 2=8 3=2 5="#users"
+CLASS cell 1=1 2=9 3=2 5="#users"
+CLASS cell 1=1 2=10 3=2 5="#users"
+CLASS cell 1=1 2=11 3=2 5="#users"
+CLASS cell 1=1 2=13 3=2 5="#users"
+CLASS cell 1=4 2=4 4=11 5="#users"
+CLASS cell 1=6 2=4 3=2 5="#users"
+CLASS cell 1=7 2=4 5="#users"
+CLASS cell 1=6 2=5 3=2 4=10 5="#users"
+CLASS cell 1=1 2=15 3=2 5="@update#market"
+CLASS cell 1=1 2=16 3=2 4=3 5="sysview#market"
+CLASS cell 1=1 2=19 3=2 5="@update#market"
+CLASS cell 1=4 2=15 4=6 5="@update#market"
+CLASS cell 1=6 2=15 3=2 5="repo#market"
+CLASS cell 1=6 2=16 3=2 5="repo#market"
+CLASS cell 1=6 2=18 3=2 5="repo#market"
+CLASS cell 1=6 2=19 5="repo#market"
+CLASS cell 1=7 2=19 5="repo#market"
+CLASS cell 1=6 2=20 3=2 5="repo#market"
+CLASS cell 1=1 2=21 3=7 5="wall#look"
+CLASS cell 1=1 2=22 3=7 4=2 5="wall#look"
+CLASS view 1=899
+CLASS col 0=#62 1=16 2=16 3=16
+CLASS col 0=#62 1=116 2=116 3=116
+CLASS col 0=#62 1=180 2=120
+CLASS col 0=#62 1=16 2=16 3=16
+CLASS row 0=#62 1=46 2=46 3=46
+CLASS row 0=#62 1=18 2=18 3=18
+CLASS row 0=#62 1=560 2=560 3=560
+CLASS row 0=#62 1=420 2=420 3=420
+CLASS row 0=#62 1=26 2=26 3=26
+CLASS row 0=#62 1=117 2=117 3=117
+CLASS row 0=#62 1=14 2=14 3=14
+CLASS row 0=#62 1=62 2=62 3=62
+CLASS row 0=#62 1=26 2=26 3=26
+CLASS row 0=#62 1=50 2=50 3=50
+CLASS row 0=#62 1=50 2=50 3=50
+CLASS row 0=#62 1=50 2=50 3=50
+CLASS row 0=#62 1=0 2=0 3=0
+CLASS row 0=#62 1=46 2=46 3=46
+CLASS row 0=#62 1=22 2=22 3=22
+CLASS row 0=#62 1=26 2=26 3=26
+CLASS row 0=#62 1=360 2=360 3=360
+CLASS row 0=#62 1=26 2=26 3=26
+CLASS row 0=#62 1=92 2=92 3=92
+CLASS row 0=#62 1=62 2=62 3=62
+CLASS row 0=#62 1=26 2=26 3=26
+CLASS row 0=#62 1=80 2=80 3=80
+CLASS row 0=#62 1=50 2=50 3=50
+CLASS row 0=#62 1=46 2=46 3=46
+CLASS row 0=#62 1=40 2=36
+CLASS row 0=#62 1=26 2=26 3=26
+CLASS row 0=#62 1=130 2=130 3=130
+CLASS row 0=#62 1=1 2=0
+CLASS place 0=#62 1=#34 2=1 3=0 4=2
+CLASS place 0=#62 1=#35 2=1 3=2 4=2 6="profile#me"
+CLASS place 0=#62 1=#36 2=1 3=3 4=2 6="#net"
+CLASS place 0=#62 1=#37 2=1 3=4 4=2 6="#users"
+CLASS place 0=#62 1=#38 2=1 3=5 4=2 6="#users"
+CLASS place 0=#62 1=#39 2=1 3=7 6="#users"
+CLASS place 0=#62 1=#40 2=2 3=7 6="#users"
+CLASS place 0=#62 1=#41 2=1 3=8 4=2 6="#users"
+CLASS place 0=#62 1=#42 2=1 3=9 4=2 6="#users"
+CLASS place 0=#62 1=#43 2=1 3=10 4=2 6="#users"
+CLASS place 0=#62 1=#44 2=1 3=11 4=2 6="#users"
+CLASS place 0=#62 1=#45 2=1 3=13 4=2 6="#users"
+CLASS place 0=#62 1=#47 2=1 3=15 4=2 6="#users"
+CLASS place 0=#62 1=#48 2=2 3=15 6="#users"
+CLASS place 0=#62 1=#49 2=1 3=16 4=2 6="#users"
+CLASS place 0=#62 1=#50 2=1 3=17 4=2 6="@update#market"
+CLASS place 0=#62 1=#51 2=1 3=18 4=2 6="sysview#market"
+CLASS place 0=#62 1=#52 2=1 3=19 4=2 6="@update#market"
+CLASS place 0=#62 1=#54 2=1 3=20 4=2 6="repo#market"
+CLASS place 0=#62 1=#55 2=1 3=21 4=2 6="repo#market"
+CLASS place 0=#62 1=#56 2=1 3=22 4=2 6="repo#market"
+CLASS place 0=#62 1=#57 2=1 3=23 6="repo#market"
+CLASS place 0=#62 1=#58 2=2 3=23 6="repo#market"
+CLASS place 0=#62 1=#59 2=1 3=24 4=2 6="repo#market"
+CLASS place 0=#62 1=#60 2=1 3=25 4=2 6="wall#look"
+CLASS place 0=#62 1=#61 2=1 3=26 4=2 5=2 6="wall#look"
+CLASS grid 0="sbtray-l" 1="sbtray" 2="relative" 3=1
+CLASS col 0=#121 1=32 2=32 3=32
+CLASS col 0=#121 1=30 2=30 3=30
+CLASS col 0=#121 1=50 2=50 3=50
+CLASS row 0=#121 1=40 2=40 3=40
+CLASS cell 0=#121 1=0 2=0
+CLASS cell 0=#121 1=1 2=0 5="sysview"
+CLASS cell 0=#121 1=2 2=0
+CLASS choice 0=#34 1="me=Обліковий запис;net=Мережа;!users=Користувачі;!market=Магазин і оновлення;look=Вигляд" 2="tabs" 3="me" 5="?"
+CLASS profile 0=#35
+CLASS netmenu 0=#36 1="step fill page"
+CLASS label 0=#37 1="@users" 2="h"
+CLASS list 0=#38 2="user" 3="fit"
+CLASS click 0=#39 1="@del" 2="btn"
+CLASS click 0=#40 1="Заявки" 2="btn"
+CLASS go 0="/users/"
+CLASS label 0=#41 1="Новий користувач" 2="h"
+CLASS input 0=#42 1="Імʼя: малі a–z, цифри" 5="name" 6="new"
+CLASS choice 0=#43 1="user=користувач;admin=адміністратор" 3="user"
+CLASS input 0=#44 1="Пароль: від 6 знаків" 2=1 5="pass" 6="new"
+CLASS click 0=#45 1="@add" 2="btn primary" 4="new"
+CLASS label 0=#46 1="" 2="fill pane"
+CLASS label 0=#47 1="Права групи «Усі»" 2="h"
+CLASS label 0=#48 1="" 2="muted right"
+CLASS tree 0=#49 3="rwx" 4="words" 9=true
+CLASS label 0=#50 1="Оновлення" 2="h"
+CLASS sysview 0=#51 1="about"
+CLASS click 0=#52 1="Перевірити оновлення" 2="btn primary"
+CLASS go 0="/update/"
+CLASS label 0=#53 1="" 2="fill pane"
+CLASS label 0=#54 1="Репозиторії магазину" 2="h"
+CLASS list 0=#55 3="fit"
+CLASS input 0=#56 1="https://…/raw/" 5="url" 6="repo"
+CLASS click 0=#57 1="@add" 2="btn primary" 4="repo"
+CLASS click 0=#58 1="@del" 2="btn"
+CLASS label 0=#59 1="Корінь сирих файлів git: з них маркетплейс ставить деталі." 2="muted small"
+CLASS repo 10="list"
+CLASS label 0=#60 1="Заставка стола" 2="h"
+CLASS wall 0=#61 3=true
+CLASS go 0="/system/"
+CLASS netmenu 0=#126
+CLASS sysview 0=#127 1="tray"
+CLASS clock 0=#128 2=true
+WIRE v #0 .26 #129 .5
+WIRE v #0 .26 #131 .10
+WIRE v #0 .26 #130 .3
+WIRE v #0 .25 #130 .2
+WIRE v #0 .37 #130 .4
+WIRE l #0 .2 #130 .0
+WIRE l #0 .2 #144 .64
+CHANGE #170 1="@saved" 2="muted right"
+WIRE l #0 .2 #140 .64
+CHANGE #171 3=""
+WIRE l #0 .2 #138 .64
+CHANGE #172 3=""
+WIRE l #0 .4 #130 .1
+WIRE l #0 .4 #144 .64
+CHANGE #174 1="@baduser" 2="err right small"
+WIRE l #0 .3 #130 .2
+WIRE l #0 .3 #144 .64
+CHANGE #176 1="@denied" 2="err right"
+WIRE v #0 .6 #133 .1
+WIRE v #0 .3 #157 .1
+WIRE v #0 .0 #161 .2
+WIRE v #0 .0 #131 .2
+WIRE v #0 .1 #161 .3
+WIRE v #0 .1 #131 .3
+WIRE v #0 .2 #161 .4
+WIRE v #0 .2 #131 .4
+WIRE v #0 .4 #161 .5
+WIRE v #0 .4 #131 .5
+WIRE v #0 .5 #161 .6
+WIRE v #0 .5 #131 .6
+WIRE l #0 .5 #163 .0
+WIRE l #0 .6 #162 .0
+WIRE l #0 .6 #147 .0
+WIRE l #129 .0 #144 .64
+CHANGE #192 1=""
+WIRE v #130 .5 #0 .7
+WIRE l #130 .0 #0 .7
+WIRE v #131 .7 #0 .0
+WIRE v #131 .8 #0 .1
+WIRE l #131 .0 #0 .0
+WIRE l #131 .1 #0 .1
+WIRE l #133 .0 #138 .64
+WIRE l #133 .0 #143 .64
+CHANGE #200 1="@rights"
+WIRE v #133 .5 #139 .3
+WIRE l #134 .0 #133 .0
+WIRE l #134 .0 #0 .3
+WIRE l #135 .0 #136 .0
+WIRE v #138 .3 #0 .2
+WIRE v #139 .3 #0 .3
+WIRE v #140 .3 #0 .4
+WIRE l #141 .0 #0 .2
+WIRE v #145 .8 #0 .6
+WIRE l #145 .4 #0 .6
+WIRE v #0 .7 #145 .513
+WIRE v #133 .5 #145 .514
+WIRE l #148 .0 #149 .0
+WIRE l #152 .0 #153 .64
+WIRE v #152 .4 #157 .3
+WIRE v #153 .3 #157 .3
+WIRE l #153 .0 #157 .3
+WIRE l #154 .0 #157 .3
+WIRE l #155 .0 #152 .0
+WIRE l #155 .0 #157 .4
+WIRE v #157 .5 #152 .1
+WIRE l #157 .1 #0 .5
+WIRE v #157 .6 #156 .1
+WIRE v #161 .7 #0 .0
+WIRE v #161 .8 #0 .1
+WIRE l #161 .0 #0 .0
+WIRE l #161 .1 #0 .1
+WIRE l #162 .0 #160 .0
+UNMAKE #208
+CHANGE #22 1=34 2=34 3=34
+CHANGE #79 1=34 2=34 3=34
+CHANGE #141 3=true
+CLASS cell 1=1 2=12 3=2 5="#users"
+CLASS place 0=#62 1=#229 2=1 3=12 4=2 6="#users"
+CLASS agree 0=#229 1="Приймаю [умови](https://sotask.life/safety/)"
+WIRE l #141 .0 #231 .0
+WIRE l #231 .0 #0 .2
+WIRE l #231 .2 #141 .64
+CHANGE #234 3=true
+WIRE l #231 .3 #141 .64
+CHANGE #235 3=false
+WIRE l #0 .2 #231 .64
+CHANGE #236 3=false

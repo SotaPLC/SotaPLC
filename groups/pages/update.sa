@@ -1,0 +1,89 @@
+main null "update" 1
+CHANGE #0 0="Оновлення — Sota SK" 1="Оновлення" 3=2000 4=false 7=2 8=6
+CLASS col 1=12 2=12 3=12
+CLASS col 1=260 2=150 3=300
+CLASS col 1=300 2=150 3=420
+CLASS col 1=12
+CLASS row 1=12 2=12 3=12
+CLASS row 1=36 2=36 3=36
+CLASS row 1=36 2=36 3=36
+CLASS row 1=36 2=36 3=36
+CLASS row 1=36 2=36 3=36
+CLASS row 1=36 2=36 3=36
+CLASS row 1=60 2=48 3=72
+CLASS row 1=48 2=36 3=60
+CLASS row 1=52 2=52 3=52
+CLASS row 1=60 2=36 3=72
+CLASS row 1=12
+CLASS cell 1=1 2=1
+CLASS cell 1=2 2=1
+CLASS cell 1=1 2=2
+CLASS cell 1=2 2=2
+CLASS cell 1=1 2=3
+CLASS cell 1=2 2=3
+CLASS cell 1=1 2=4
+CLASS cell 1=2 2=4
+CLASS cell 1=1 2=5
+CLASS cell 1=2 2=5
+CLASS cell 1=1 2=6 3=2
+CLASS cell 1=1 2=7 3=2
+CLASS cell 1=1 2=8
+CLASS cell 1=2 2=8
+CLASS cell 1=1 2=9 3=2
+CLASS label 0=#16 1="Оновлення" 2="h"
+CLASS click 0=#17 1="← Налаштування" 2="btn"
+CLASS go 0="/options/#market"
+CLASS label 0=#18 1="На пристрої" 2="mid"
+CLASS label 0=#19 1="" 2="mid u-ver"
+CLASS label 0=#20 1="У репозиторії" 2="mid"
+CLASS label 0=#21 1="" 2="mid u-avail"
+CLASS label 0=#22 1="Лишилось оновити" 2="mid"
+CLASS label 0=#23 1="" 2="mid u-left"
+CLASS label 0=#24 1="Залишено як є" 2="mid"
+CLASS label 0=#25 1="" 2="mid u-skip"
+CLASS map 1="0=Натисніть «Перевірити» — пристрій спитає репозиторій, чи є оновлення;1=Читаю опис випуску й звіряю з пристроєм…;2=Оновлюю ядро. Пристрій перезапуститься й продовжить сам — сторінку закривати не треба;3=Оновлюю документи…;4=Оновлюю деталі…;5=Оновлюю сторінки…;6=Є оновлення. Натисніть «Оновити»;7=Усе найновіше — оновлювати нічого;8=Не вдалося"
+CLASS label 0=#26 1="" 2="mid u-stat"
+CLASS map 1="0=;400=хибна адреса репозиторію або вміст не той, що в описі випуску;403=немає прав;404=у репозиторії немає випуску для цього пристрою;409=пристрій зайнятий;495=сервер репозиторію не підтвердив себе сертифікатом;501=цей пристрій не бере з адрес https://;412=випуск зібрано для іншої плати;413=випуск не вміщається в пристрій;417=нове ядро не запустилось — пристрій повернув попереднє;422=опис випуску зіпсований;424=у випуску немає ядра;428=у переліку немає репозиторію — додайте його в «Налаштуваннях»;502=репозиторій не відповідає;503=пристроєві бракує пам'яті — спробуйте ще раз;504=репозиторій не відповідає;507=на пристрої немає місця;508=оновлення тричі не дійшло кінця;*=$"
+CLASS label 0=#27 1="" 2="err mid u-why hide"
+CLASS map 1="8=1;*=0"
+CLASS cond
+CLASS map 1="1=0;2=0;3=0;4=0;5=0;*=1"
+CLASS cond
+CLASS map 1="6=1;*=0"
+CLASS cond
+CLASS label 0=#30 1="Пристрій зараз не відповідає. Якщо оновлюється ядро — він перезапускається: зачекайте, сторінка продовжить сама" 2="muted mid u-away hide"
+CLASS click 0=#28 1="Перевірити" 2="btn u-chk"
+CLASS click 0=#29 1="Оновити" 2="btn primary u-upd hide"
+WIRE v #0 .0 #35 .1
+WIRE v #0 .1 #37 .1
+WIRE v #0 .2 #42 .0
+WIRE v #0 .2 #48 .0
+WIRE v #0 .2 #50 .0
+WIRE v #0 .2 #46 .0
+WIRE v #0 .3 #39 .1
+WIRE v #0 .4 #41 .1
+WIRE v #0 .5 #44 .0
+WIRE l #0 .64 #52 .64
+CHANGE #64 2="muted mid u-away"
+WIRE l #0 .65 #52 .64
+CHANGE #65 2="muted mid u-away hide"
+WIRE l #32 .0 #33 .0
+WIRE v #42 .2 #43 .1
+WIRE v #44 .2 #45 .1
+WIRE v #46 .2 #47 .0
+WIRE l #47 .0 #45 .64
+CHANGE #70 2="err mid u-why"
+WIRE l #47 .1 #45 .64
+CHANGE #71 2="err mid u-why hide"
+WIRE v #48 .2 #49 .0
+WIRE l #49 .0 #53 .64
+CHANGE #73 2="btn u-chk"
+WIRE l #49 .1 #53 .64
+CHANGE #74 2="btn u-chk hide"
+WIRE v #50 .2 #51 .0
+WIRE l #51 .0 #54 .64
+CHANGE #76 2="btn primary u-upd"
+WIRE l #51 .1 #54 .64
+CHANGE #77 2="btn primary u-upd hide"
+WIRE l #53 .0 #0 .0
+WIRE l #54 .0 #0 .1

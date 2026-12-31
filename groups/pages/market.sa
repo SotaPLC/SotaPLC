@@ -1,0 +1,25 @@
+main null "market" 1
+CHANGE #0 0="Маркетплейс — Sota SK" 1="Маркетплейс" 4=false 6=2 7=4 8=6
+CLASS col 1=12 2=12 3=12
+CLASS col 1=640
+CLASS col 1=12 2=12 3=12
+CLASS row 1=12 2=12 3=12
+CLASS row 1=40 2=40 3=40
+CLASS row 1=600 2=160
+CLASS row 1=0 2=0 3=0
+CLASS cell 1=1 2=1
+CLASS cell 1=1 2=2
+CLASS input 0=#8 1="Пошук…"
+CLASS repo 0=#9 1=""
+WIRE v #0 .0 #11 .1
+WIRE v #0 .1 #11 .8
+WIRE v #0 .2 #11 .9
+WIRE l #0 .0 #11 .5
+WIRE l #0 .1 #11 .6
+WIRE v #0 .3 #11 .11
+WIRE v #0 .4 #11 .13
+WIRE v #0 .5 #11 .14
+WIRE v #10 .3 #11 .7
+WIRE l #11 .0 #0 .1
+WIRE l #11 .2 #0 .2
+WIRE l #11 .3 #0 .3

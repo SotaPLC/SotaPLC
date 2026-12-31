@@ -1,0 +1,13 @@
+.sota-dbg-chart { position: relative; width: 100%; height: 100%; box-sizing: border-box; overflow: hidden; container-type: size;
+  font: 600 10px system-ui, sans-serif; line-height: 1; color: var(--text); white-space: nowrap; pointer-events: none; }
+.sota-dbg-chart svg { position: absolute; left: 2px; top: 2px; width: calc(100% - 4px); height: calc(100% - 4px); overflow: visible; }
+.sota-dbg-chart path { fill: none; stroke: var(--ok); stroke-width: 1.5; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.sota-dbg-chart .now { position: absolute; left: 3px; top: 2px; display: flex; gap: 3px; max-width: calc(100% - 6px); overflow: hidden; }
+.sota-dbg-chart b { color: var(--ok); overflow: hidden; text-overflow: ellipsis; }
+.sota-dbg-chart i { color: var(--text-2); font-weight: 400; font-style: normal; }
+.sota-dbg-chart .hi, .sota-dbg-chart .lo { position: absolute; right: 12px; font-size: 8px; font-weight: 400; color: var(--text-3); }
+.sota-dbg-chart .hi { top: 2px; }
+.sota-dbg-chart .lo { bottom: 2px; }
+.sota-dbg-chart[data-state="old"] path { stroke: var(--text-3); }
+.sota-dbg-chart[data-state="old"] b { color: var(--text-3); }
+@container (max-height: 40px) { .sota-dbg-chart .hi, .sota-dbg-chart .lo { display: none; } }

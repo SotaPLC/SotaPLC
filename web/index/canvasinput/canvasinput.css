@@ -1,0 +1,6 @@
+.sota-dbg-input { width: 100%; height: 100%; box-sizing: border-box; margin: 0; padding: 0 4px; border: 1px solid var(--border-2); border-radius: 3px;
+  background: var(--surface-2); color: var(--text); font: 10px system-ui, sans-serif; line-height: 1; outline: none; }
+.sota-dbg-input::placeholder { color: var(--text-3); }
+.sota-dbg-input:focus { border-color: var(--accent); }
+.sota-dbg-input[data-state="sent"] { background: var(--accent-weak); border-color: var(--accent); }
+.sota-dbg-input[data-state="bad"] { background: var(--danger-weak); border-color: var(--danger); color: var(--danger); }

@@ -1,0 +1,142 @@
+// Numbers of the classes, generated from data/table/table.sa.
+#ifndef SOTA_CLASSES_H
+#define SOTA_CLASSES_H
+
+#define CL_LED        0u
+#define CL_BUTTON     1u
+#define CL_ADC        2u
+#define CL_WIFI       3u
+#define CL_FS         4u
+#define CL_ROLES      5u
+#define CL_LOGIN      6u
+#define CL_TIMER      8u
+#define CL_WEB        9u
+#define CL_USERS      10u
+#define CL_APPS       11u
+#define CL_GPIO       12u
+#define CL_PWM        13u
+#define CL_TELEPORT   14u
+#define CL_ESP8266    15u
+#define CL_DEVICES    16u
+#define CL_LOADER     17u
+#define CL_LLM        19u
+#define CL_PID        20u
+#define CL_MEMORY     21u
+#define CL_RTC        24u
+#define CL_SCHEDULE   25u
+#define CL_SERVICE    26u
+#define CL_RESOURCE   27u
+#define CL_AGENT      28u
+#define CL_GIT        30u
+#define CL_HUB        48u
+#define CL_ZBPRESENCE 70u
+#define CL_ZBMOTION   71u
+#define CL_ZBRELAY    72u
+#define CL_PULSE      117u
+#define CL_POWER      140u
+#define CL_EPD        141u
+#define CL_SYSINFO    144u
+#define CL_DS18B20    145u
+#define CL_MQ135GAS   165u
+#define CL_APEPUMP    166u
+
+#define CL_PAIRS_OLD 0
+#define CL_PAIRS(X) \
+    X(CL_WIFI, 8184u) \
+    X(CL_FS, 8183u) \
+    X(CL_ROLES, 8182u) \
+    X(CL_LOGIN, 8181u) \
+    X(CL_WEB, 8180u) \
+    X(CL_USERS, 8179u) \
+    X(CL_APPS, 8178u) \
+    X(CL_TELEPORT, 8175u) \
+    X(CL_ESP8266, 8174u) \
+    X(CL_DEVICES, 8173u) \
+    X(CL_LOADER, 8172u) \
+    X(CL_LLM, 8170u) \
+    X(CL_RTC, 8166u) \
+    X(CL_SERVICE, 8164u) \
+    X(CL_RESOURCE, 8163u) \
+    X(CL_AGENT, 66560u) \
+    X(CL_GIT, 66561u) \
+    X(CL_HUB, 8191u) \
+    X(CL_ZBPRESENCE, 66562u) \
+    X(CL_ZBMOTION, 66563u) \
+    X(CL_ZBRELAY, 66564u)
+
+#define CL_PAIRS_PARTS(X) \
+    X(CL_LED, 8187u) \
+    X(CL_BUTTON, 8186u) \
+    X(CL_ADC, 8185u) \
+    X(CL_TIMER, 8190u) \
+    X(CL_GPIO, 8177u) \
+    X(CL_PWM, 8176u) \
+    X(CL_PID, 8169u) \
+    X(CL_MEMORY, 8189u) \
+    X(CL_SCHEDULE, 8165u) \
+    X(CL_PULSE, 8114u) \
+    X(CL_DS18B20, 8115u) \
+    X(CL_APEPUMP, 8111u)
+
+#define CL_PAIRS_ESP32(X) \
+    X(CL_POWER, 68608u) \
+    X(CL_EPD, 68609u) \
+    X(CL_SYSINFO, 8104u) \
+    X(CL_MQ135GAS, 8112u)
+
+#define CL_ACCOUNT 98u
+#define CL_ACCOUNT_TWO 8143u
+#define CL_ADDR 101u
+#define CL_ADDR_TWO 8140u
+#define CL_APP 111u
+#define CL_APP_TWO 8130u
+#define CL_AREA 168u
+#define CL_AREA_TWO 8109u
+#define CL_ASK 163u
+#define CL_ASK_TWO 8113u
+#define CL_BOARD 93u
+#define CL_BOARD_TWO 8148u
+#define CL_CHAN 103u
+#define CL_CHAN_TWO 8138u
+#define CL_ENDPOINT 107u
+#define CL_ENDPOINT_TWO 8134u
+#define CL_ENTRY 99u
+#define CL_ENTRY_TWO 8142u
+#define CL_FW 167u
+#define CL_FW_TWO 8110u
+#define CL_HAS 96u
+#define CL_HAS_TWO 8145u
+#define CL_KIT 95u
+#define CL_KIT_TWO 8146u
+#define CL_LAYER 85u
+#define CL_LAYER_TWO 8156u
+#define CL_NET 112u
+#define CL_NET_TWO 8129u
+#define CL_OWN 150u
+#define CL_OWN_TWO 8101u
+#define CL_PEER 109u
+#define CL_PEER_TWO 8132u
+#define CL_PKEY 108u
+#define CL_PKEY_TWO 8133u
+#define CL_PLUG 104u
+#define CL_PLUG_TWO 8137u
+#define CL_PORT 94u
+#define CL_PORT_TWO 8147u
+#define CL_PROTO 102u
+#define CL_PROTO_TWO 8139u
+#define CL_RIGHT 97u
+#define CL_RIGHT_TWO 8144u
+#define CL_SEEN 110u
+#define CL_SEEN_TWO 8131u
+#define CL_SOURCE 106u
+#define CL_SOURCE_TWO 8135u
+#define CL_SYSSTAT 146u
+#define CL_SYSSTAT_TWO 8103u
+#define CL_SYSTASK 147u
+#define CL_SYSTASK_TWO 8102u
+#define CL_USE 100u
+#define CL_USE_TWO 8141u
+#define CL_WEBC 105u
+#define CL_WEBC_TWO 8136u
+
+#endif

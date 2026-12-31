@@ -1,0 +1,169 @@
+# Web documents: image - board, version, time stamp, board folder, cache label and the digest it belongs to; doc - address, file, kind,
+# compressed (0 - no, 1 - pigz, 2 - zlib), true - for a new board only; only - board, file, the file this board has instead; cube - widget.
+CLASS image 0="nodemcu32s" 1="0.79.2" 2=1798732519 3="0XP3S6QJAK" 4="039e6fab" 5="ec27edcb"
+CLASS image 0="wroom32" 1="0.79.2" 2=1798732519 3="0XRRDXPYYY" 4="3ce2a6b0" 5="e45cef4a"
+CLASS doc 0="/sota.js" 1="sota.js" 2=0 3=1
+CLASS doc 0="/index/favicon.png" 1="index/favicon.png" 2=0 3=0
+CLASS doc 0="/page/page.js" 1="page/page.js" 2=0 3=1
+CLASS doc 0="/page/cubes.js" 1="" 2=0 3=1
+CLASS doc 0="/page/words.js" 1="page/words.js" 2=0 3=1
+CLASS doc 0="/sotaide" 1="sotaide/index.html" 2=1 3=2
+CLASS doc 0="/sotaide/copy.js" 1="sotaide/copy.js" 2=0 3=1
+CLASS doc 0="/sotaide/sotaide.js" 1="sotaide/sotaide.js" 2=0 3=1
+CLASS doc 0="/sotaide/words.js" 1="sotaide/words.js" 2=0 3=1
+CLASS doc 0="/index/agree/agree.js" 1="index/agree/agree.js" 2=0 3=1
+CLASS doc 0="/index/conf.sa" 1="index/conf.sa" 2=0 3=1
+CLASS doc 0="/index/box/box.js" 1="index/box/box.js" 2=0 3=1
+CLASS doc 0="/index/canvasbutton/canvasbutton.css" 1="index/canvasbutton/canvasbutton.css" 2=0 3=1
+CLASS doc 0="/index/canvasbutton/canvasbutton.js" 1="index/canvasbutton/canvasbutton.js" 2=0 3=1
+CLASS doc 0="/index/canvaschart/canvaschart.css" 1="index/canvaschart/canvaschart.css" 2=0 3=1
+CLASS doc 0="/index/canvaschart/canvaschart.js" 1="index/canvaschart/canvaschart.js" 2=0 3=1
+CLASS doc 0="/index/canvasgrid/canvasgrid.css" 1="index/canvasgrid/canvasgrid.css" 2=0 3=1
+CLASS doc 0="/index/canvasgrid/canvasgrid.js" 1="index/canvasgrid/canvasgrid.js" 2=0 3=1
+CLASS doc 0="/index/canvasinput/canvasinput.css" 1="index/canvasinput/canvasinput.css" 2=0 3=1
+CLASS doc 0="/index/canvasinput/canvasinput.js" 1="index/canvasinput/canvasinput.js" 2=0 3=1
+CLASS doc 0="/index/canvasjoystick/canvasjoystick.css" 1="index/canvasjoystick/canvasjoystick.css" 2=0 3=1
+CLASS doc 0="/index/canvasjoystick/canvasjoystick.js" 1="index/canvasjoystick/canvasjoystick.js" 2=0 3=1
+CLASS doc 0="/index/canvaslamp/canvaslamp.css" 1="index/canvaslamp/canvaslamp.css" 2=0 3=1
+CLASS doc 0="/index/canvaslamp/canvaslamp.js" 1="index/canvaslamp/canvaslamp.js" 2=0 3=1
+CLASS doc 0="/index/canvasslider/canvasslider.css" 1="index/canvasslider/canvasslider.css" 2=0 3=1
+CLASS doc 0="/index/canvasslider/canvasslider.js" 1="index/canvasslider/canvasslider.js" 2=0 3=1
+CLASS doc 0="/index/canvasswitch/canvasswitch.css" 1="index/canvasswitch/canvasswitch.css" 2=0 3=1
+CLASS doc 0="/index/canvasswitch/canvasswitch.js" 1="index/canvasswitch/canvasswitch.js" 2=0 3=1
+CLASS doc 0="/index/choice/choice.css" 1="index/choice/choice.css" 2=0 3=1
+CLASS doc 0="/index/choice/choice.js" 1="index/choice/choice.js" 2=0 3=1
+CLASS doc 0="/index/circuit/circuit.js" 1="index/circuit/circuit.js" 2=0 3=1
+CLASS doc 0="/index/click/click.js" 1="index/click/click.js" 2=0 3=1
+CLASS doc 0="/index/clock/clock.css" 1="index/clock/clock.css" 2=0 3=1
+CLASS doc 0="/index/clock/clock.js" 1="index/clock/clock.js" 2=0 3=1
+CLASS doc 0="/index/comment/comment.css" 1="index/comment/comment.css" 2=0 3=1
+CLASS doc 0="/index/comment/comment.js" 1="index/comment/comment.js" 2=0 3=1
+CLASS doc 0="/index/comment/ide.js" 1="index/comment/ide.js" 2=0 3=1
+CLASS doc 0="/index/cond/cond.js" 1="index/cond/cond.js" 2=0 3=1
+CLASS doc 0="/index/console/console.css" 1="index/console/console.css" 2=0 3=2
+CLASS doc 0="/index/console/console.js" 1="index/console/console.js" 2=0 3=1
+CLASS doc 0="/index/debug/debug.css" 1="index/debug/debug.css" 2=0 3=1
+CLASS doc 0="/index/debug/debug.js" 1="index/debug/debug.js" 2=0 3=1
+CLASS doc 0="/index/devscan/devscan.css" 1="index/devscan/devscan.css" 2=0 3=1
+CLASS doc 0="/index/devscan/devscan.js" 1="index/devscan/devscan.js" 2=0 3=1
+CLASS doc 0="/index/divider/divider.css" 1="index/divider/divider.css" 2=0 3=1
+CLASS doc 0="/index/divider/divider.js" 1="index/divider/divider.js" 2=0 3=1
+CLASS doc 0="/index/editor/editor.css" 1="index/editor/editor.css" 2=0 3=1
+CLASS doc 0="/index/editor/editor.js" 1="index/editor/editor.js" 2=0 3=1
+CLASS doc 0="/index/filemanager/conf.sa" 1="index/filemanager/conf.sa" 2=0 3=1
+CLASS doc 0="/index/filemanager/filemanager.css" 1="index/filemanager/filemanager.css" 2=0 3=1
+CLASS doc 0="/index/filemanager/filemanager.js" 1="index/filemanager/filemanager.js" 2=0 3=1
+CLASS doc 0="/index/go/go.js" 1="index/go/go.js" 2=0 3=1
+CLASS doc 0="/index/grid/grid.js" 1="index/grid/grid.js" 2=0 3=1
+CLASS doc 0="/index/iconbutton/iconbutton.css" 1="index/iconbutton/iconbutton.css" 2=0 3=1
+CLASS doc 0="/index/iconbutton/iconbutton.js" 1="index/iconbutton/iconbutton.js" 2=0 3=1
+CLASS doc 0="/index/index.json" 1="index/index.json" 2=0 3=1
+CLASS doc 0="/index/input/input.js" 1="index/input/input.js" 2=0 3=1
+CLASS doc 0="/index/inspector/inspector.css" 1="index/inspector/inspector.css" 2=0 3=1
+CLASS doc 0="/index/inspector/inspector.js" 1="index/inspector/inspector.js" 2=0 3=1
+CLASS doc 0="/index/label/label.js" 1="index/label/label.js" 2=0 3=1
+CLASS doc 0="/index/lamp/lamp.js" 1="index/lamp/lamp.js" 2=0 3=1
+CLASS doc 0="/index/list/list.js" 1="index/list/list.js" 2=0 3=1
+CLASS doc 0="/index/logiceditor/logiceditor.css" 1="index/logiceditor/logiceditor.css" 2=0 3=1
+CLASS doc 0="/index/logiceditor/logiceditor.js" 1="index/logiceditor/logiceditor.js" 2=0 3=1
+CLASS doc 0="/index/main/icons.json" 1="index/main/icons.json" 2=0 3=1
+CLASS doc 0="/index/main/main.css" 1="index/main/main.css" 2=0 3=1
+CLASS doc 0="/index/main/main.js" 1="index/main/main.js" 2=0 3=1
+CLASS doc 0="/index/map/conf.sa" 1="index/map/conf.sa" 2=0 3=1
+CLASS doc 0="/index/map/map.js" 1="index/map/map.js" 2=0 3=1
+CLASS doc 0="/index/mark/mark.js" 1="index/mark/mark.js" 2=0 3=1
+CLASS doc 0="/index/monitor/monitor.css" 1="index/monitor/monitor.css" 2=0 3=1
+CLASS doc 0="/index/monitor/monitor.js" 1="index/monitor/monitor.js" 2=0 3=1
+CLASS doc 0="/index/netmenu/netmenu.css" 1="index/netmenu/netmenu.css" 2=0 3=1
+CLASS doc 0="/index/netmenu/netmenu.js" 1="index/netmenu/netmenu.js" 2=0 3=1
+CLASS doc 0="/index/palette/palette.css" 1="index/palette/palette.css" 2=0 3=1
+CLASS doc 0="/index/palette/palette.js" 1="index/palette/palette.js" 2=0 3=1
+CLASS doc 0="/index/pinout/nodemcu32s.sa" 1="index/pinout/nodemcu32s.sa" 2=0 3=1
+CLASS doc 0="/index/pinout/nodemcu32s.svg" 1="index/pinout/nodemcu32s.svg" 2=0 3=1
+CLASS doc 0="/index/pinout/pinout.css" 1="index/pinout/pinout.css" 2=0 3=1
+CLASS doc 0="/index/pinout/pinout.js" 1="index/pinout/pinout.js" 2=0 3=1
+CLASS doc 0="/index/pinout/wroom32.sa" 1="index/pinout/wroom32.sa" 2=0 3=1
+CLASS doc 0="/index/pinout/wroom32.svg" 1="index/pinout/wroom32.svg" 2=0 3=1
+CLASS doc 0="/index/profile/profile.css" 1="index/profile/profile.css" 2=0 3=1
+CLASS doc 0="/index/profile/profile.js" 1="index/profile/profile.js" 2=0 3=1
+CLASS doc 0="/index/repo/repo.css" 1="index/repo/repo.css" 2=0 3=1
+CLASS doc 0="/index/repo/repo.js" 1="index/repo/repo.js" 2=0 3=1
+CLASS doc 0="/index/repo/web.js" 1="index/repo/web.js" 2=0 3=1
+CLASS doc 0="/index/rows/rows.css" 1="index/rows/rows.css" 2=0 3=1
+CLASS doc 0="/index/rows/rows.js" 1="index/rows/rows.js" 2=0 3=1
+CLASS doc 0="/index/segment/segment.css" 1="index/segment/segment.css" 2=0 3=1
+CLASS doc 0="/index/segment/segment.js" 1="index/segment/segment.js" 2=0 3=1
+CLASS doc 0="/index/select/select.js" 1="index/select/select.js" 2=0 3=1
+CLASS doc 0="/index/slider/slider.js" 1="index/slider/slider.js" 2=0 3=1
+CLASS doc 0="/index/statusbar/statusbar.css" 1="index/statusbar/statusbar.css" 2=0 3=1
+CLASS doc 0="/index/statusbar/statusbar.js" 1="index/statusbar/statusbar.js" 2=0 3=1
+CLASS doc 0="/index/switch/switch.js" 1="index/switch/switch.js" 2=0 3=1
+CLASS doc 0="/index/sysview/sysview.css" 1="index/sysview/sysview.css" 2=0 3=1
+CLASS doc 0="/index/sysview/sysview.js" 1="index/sysview/sysview.js" 2=0 3=1
+CLASS doc 0="/index/tiles/tiles.js" 1="index/tiles/tiles.js" 2=0 3=1
+CLASS doc 0="/index/toolbar/toolbar.css" 1="index/toolbar/toolbar.css" 2=0 3=1
+CLASS doc 0="/index/toolbar/toolbar.js" 1="index/toolbar/toolbar.js" 2=0 3=1
+CLASS doc 0="/index/tree/edit.js" 1="index/tree/edit.js" 2=0 3=1
+CLASS doc 0="/index/tree/rights.js" 1="index/tree/rights.js" 2=0 3=1
+CLASS doc 0="/index/tree/tree.css" 1="index/tree/tree.css" 2=0 3=1
+CLASS doc 0="/index/tree/tree.js" 1="index/tree/tree.js" 2=0 3=1
+CLASS doc 0="/index/wall/esp12f.svg" 1="index/wall/esp12f.svg" 2=0 3=1
+CLASS doc 0="/index/wall/nodemcu32s.svg" 1="index/wall/nodemcu32s.svg" 2=0 3=1
+CLASS doc 0="/index/wall/rpi4b.svg" 1="index/wall/rpi4b.svg" 2=0 3=1
+CLASS doc 0="/index/wall/wall.js" 1="index/wall/wall.js" 2=0 3=1
+CLASS doc 0="/index/wall/wroom32.svg" 1="index/wall/wroom32.svg" 2=0 3=1
+CLASS doc 0="/index/web/group.js" 1="index/web/group.js" 2=0 3=1
+CLASS doc 0="/index/window/window.css" 1="index/window/window.css" 2=0 3=1
+CLASS doc 0="/index/window/window.js" 1="index/window/window.js" 2=0 3=1
+CLASS doc 0="/index/windows/wboot.js" 1="index/windows/wboot.js" 2=0 3=1
+CLASS doc 0="/index/windows/windows.js" 1="index/windows/windows.js" 2=0 3=1
+CLASS doc 0="/~shell" 1="shell.html" 2=4 3=2
+CLASS doc 0="/tpl/tpl-index.sa" 1="tpl/tpl-index.txt" 2=0 3=0 4=true
+CLASS doc 0="/files/" 1="" 2=null 3=0 4=true
+CLASS doc 0="/sota/note-1stblink.md" 1="first/note-1stblink.md" 2=0 3=0 4=true
+CLASS only 0="wroom32" 1="shell.html" 2="wroom32/shell.html"
+CLASS only 0="wroom32" 1="first/note-1stblink.md" 2="wroom32/note-1stblink.md"
+CLASS cube 0="agree"
+CLASS cube 0="box"
+CLASS cube 0="canvasbutton"
+CLASS cube 0="canvaschart"
+CLASS cube 0="canvasgrid"
+CLASS cube 0="canvasinput"
+CLASS cube 0="canvasjoystick"
+CLASS cube 0="canvaslamp"
+CLASS cube 0="canvasslider"
+CLASS cube 0="canvasswitch"
+CLASS cube 0="choice"
+CLASS cube 0="circuit"
+CLASS cube 0="click"
+CLASS cube 0="clock"
+CLASS cube 0="comment"
+CLASS cube 0="cond"
+CLASS cube 0="console"
+CLASS cube 0="debug"
+CLASS cube 0="devscan"
+CLASS cube 0="divider"
+CLASS cube 0="editor"
+CLASS cube 0="go"
+CLASS cube 0="grid"
+CLASS cube 0="iconbutton"
+CLASS cube 0="input"
+CLASS cube 0="inspector"
+CLASS cube 0="label"
+CLASS cube 0="lamp"
+CLASS cube 0="list"
+CLASS cube 0="logiceditor"
+CLASS cube 0="mark"
+CLASS cube 0="monitor"
+CLASS cube 0="netmenu"
+CLASS cube 0="palette"
+CLASS cube 0="rows"
+CLASS cube 0="segment"
+CLASS cube 0="select"
+CLASS cube 0="slider"
+CLASS cube 0="statusbar"
+CLASS cube 0="switch"
+CLASS cube 0="sysview"
+CLASS cube 0="tiles"
+CLASS cube 0="toolbar"
+CLASS cube 0="window"

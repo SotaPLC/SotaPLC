@@ -1,0 +1,19 @@
+# Groups of a new board: device and page - name, platform of the classes, file, true - a page of the first circuit, updates leave it alone;
+# only - board, file, the file this board has instead.
+CLASS device 0="sota" 1="esp8266" 2="sota.sa"
+CLASS device 0="ide" 1="esp8266" 2="ide.sa"
+CLASS device 0="desk" 1="esp8266" 2="desk.sa"
+CLASS device 0="setup" 1="esp8266" 2="setup.sa"
+CLASS device 0="sota.sp" 1="web" 2="sota.sp.sa"
+CLASS device 0=".repos" 1="web" 2="repos.sa"
+CLASS page 0="dashboard" 1="web" 2="dashboard.sa" 3=true
+CLASS page 0="devices" 1="web" 2="devices.sa"
+CLASS page 0="filemanager" 1="web" 2="filemanager.sa"
+CLASS page 0="login" 1="web" 2="login.sa"
+CLASS page 0="market" 1="web" 2="market.sa"
+CLASS page 0="options" 1="web" 2="options.sa"
+CLASS page 0="sotaos" 1="web" 2="sotaos.sa"
+CLASS page 0="system" 1="web" 2="system.sa"
+CLASS page 0="update" 1="web" 2="update.sa"
+CLASS page 0="users" 1="web" 2="users.sa"
+CLASS only 0="wroom32" 1="device/sota.sa" 2="wroom32/sota.sa"

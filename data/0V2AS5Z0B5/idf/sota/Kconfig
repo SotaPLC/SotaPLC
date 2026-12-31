@@ -1,0 +1,33 @@
+menu "Sota SK"
+
+    config SOTA_AREA_PARTITION
+        string "Partition given to the firmware for documents, parts and groups"
+        default ""
+        help
+            A board with its own flash layout (the firmware lives next to the factory one) names the partition here.
+            The firmware splits it from the end: 32 KB for groups, 32 KB for parts, the rest for documents.
+            Empty: the firmware uses its own partitions docs, plug and store.
+
+    config SOTA_WIFI_INHERIT
+        bool "First join with the network saved by the previous firmware"
+        default n
+        help
+            When no network is saved yet, try the one the Wi-Fi driver of the previous firmware left in nvs.
+            It becomes the board's own only after a successful join; otherwise the access point starts as usual.
+
+    config SOTA_PARTS
+        bool "Parts area: install a part as a file, without flashing the firmware"
+        depends on IDF_TARGET_ARCH_XTENSA
+        default y
+        help
+            A part file <part>.esp32.plug is stored in the plug partition and copied to executable memory.
+            It is Xtensa machine code, so RISC-V chips (ESP32-C3) have no parts area.
+
+    config SOTA_TLS
+        bool "https:// addresses: the board downloads from public repositories itself"
+        default y
+        help
+            Downloads (updates, documents, firmware) also accept https:// addresses. Trust comes from the root
+            certificate bundle of ESP-IDF. Costs about 140 KB of the image.
+
+endmenu

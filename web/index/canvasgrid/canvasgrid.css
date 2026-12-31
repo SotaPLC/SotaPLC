@@ -1,0 +1,511 @@
+.sota-canvasgrid {
+  position: relative;
+  width:    100%;
+  height:   100%;
+  background: #0d0e16;
+  color:      rgba(180, 190, 205, 0.9);
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  overflow: hidden;
+}
+
+.sota-canvasgrid.sota-cg-guides-off .sota-cg-guides,
+.sota-canvasgrid.sota-cg-guides-off .sota-cg-zone-btns,
+.sota-canvasgrid.sota-cg-guides-off .sota-cg-zone-badges { display: none !important; }
+.sota-canvasgrid.sota-cg-preview .sota-cg-ruler,
+.sota-canvasgrid.sota-cg-preview .sota-cg-corner,
+.sota-canvasgrid.sota-cg-preview .sota-cg-guides,
+.sota-canvasgrid.sota-cg-preview .sota-cg-zone-btns,
+.sota-canvasgrid.sota-cg-preview .sota-cg-zone-badges,
+.sota-canvasgrid.sota-cg-preview .sota-cg-edge { display: none !important; }
+
+.sota-cg-ruler {
+  position: absolute;
+  background: #0d0f14;
+  z-index:  50;
+  overflow: hidden;
+  user-select: none;
+}
+
+.sota-cg-ruler-h {
+  top:    0;
+  left:   18px;
+  right:  18px;
+  height: 18px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  cursor: s-resize;
+}
+
+.sota-cg-snap-markers {
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 18px;
+  z-index: 51;
+  pointer-events: none;
+}
+.sota-cg-snap-marker {
+  position: absolute;
+  top: 0; height: 18px; width: 2px;
+  margin-left: -1px;
+  background: var(--sota-accent, #3b56ee);
+  opacity: 0.85;
+  cursor: pointer;
+  pointer-events: auto;
+}
+.sota-cg-snap-marker:hover { opacity: 1; }
+.sota-cg-snap-marker.active { background: #ffaa33; opacity: 1; }
+.sota-cg-snap-marker-lbl {
+  position: absolute;
+  bottom: 1px; left: 3px;
+  font: 8px/1 ui-monospace, monospace;
+  color: var(--sota-accent, #3b56ee);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.sota-cg-snap-marker.active .sota-cg-snap-marker-lbl { color: #ffaa33; }
+.sota-canvasgrid.sota-cg-preview .sota-cg-snap-markers { display: none !important; }
+.sota-cg-ruler-v {
+  top:    18px;
+  left:   0;
+  bottom: 0;
+  width:  18px;
+  border-right: 1px solid rgba(255,255,255,0.08);
+  cursor: e-resize;
+}
+.sota-cg-ruler-r {
+  top:    18px;
+  right:  0;
+  bottom: 0;
+  width:  18px;
+  border-left: 1px solid rgba(255,255,255,0.08);
+  cursor: w-resize;
+}
+
+.sota-cg-corner {
+  position:   absolute;
+  top:        0;
+  width:      18px;
+  height:     18px;
+  background: #0d0f14;
+  z-index:    51;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  cursor: crosshair;
+}
+.sota-cg-corner-tl { left:  0; border-right: 1px solid rgba(255,255,255,0.08); }
+.sota-cg-corner-tr { right: 0; border-left:  1px solid rgba(255,255,255,0.08); }
+
+.sota-cg-area {
+  position: absolute;
+  top:    18px;
+  left:   18px;
+  right:  18px;
+  bottom: 0;
+  overflow: visible;
+  background: #0a0b13;
+}
+
+.sota-cg-frame {
+  position: absolute;
+  outline:  1px solid rgba(255,255,255,0.1);
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 8px 8px;
+  pointer-events: none;
+}
+
+.sota-cg-cells,
+.sota-cg-guides {
+  position: absolute;
+  inset:    0;
+  pointer-events: none;
+}
+.sota-cg-cells > *,
+.sota-cg-guides > * {
+  pointer-events: auto;
+}
+
+.sota-cg-edge {
+  position: absolute;
+  z-index:  75;
+  cursor:   ew-resize;
+  pointer-events: auto;
+  overflow: visible;
+}
+.sota-cg-edge-l,
+.sota-cg-edge-r {
+  top:    0;
+  width:  1px;
+  background: rgba(255,255,255,0.1);
+}
+.sota-cg-edge-b {
+  left:   0;
+  height: 1px;
+  background: rgba(255,255,255,0.1);
+  cursor: ns-resize;
+}
+.sota-cg-edge-l::before,
+.sota-cg-edge-r::before {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0;
+  left: -6px; width: 14px;
+  cursor: ew-resize;
+}
+.sota-cg-edge-b::before {
+  content: '';
+  position: absolute;
+  left: 0; right: 0;
+  top: -6px; height: 14px;
+  cursor: ns-resize;
+}
+.sota-cg-edge:hover,
+.sota-cg-edge.dragging {
+  background: rgba(200,210,225,0.3);
+}
+
+.sota-cg-edge-handle {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(90, 100, 120, 0.85);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 9999px;
+  z-index: 76;
+}
+.sota-cg-edge-l .sota-cg-edge-handle,
+.sota-cg-edge-r .sota-cg-edge-handle {
+  width:  10px;
+  height: 28px;
+  cursor: ew-resize;
+}
+.sota-cg-edge-b .sota-cg-edge-handle {
+  width:  28px;
+  height: 10px;
+  cursor: ns-resize;
+}
+.sota-cg-edge:hover .sota-cg-edge-handle,
+.sota-cg-edge.dragging .sota-cg-edge-handle {
+  background: rgba(150, 162, 185, 0.95);
+}
+
+.sota-cg-edge-label {
+  position:  absolute;
+  background: rgba(40, 46, 58, 0.95);
+  color:     rgba(180, 190, 205, 0.9);
+  border:    1px solid rgba(255,255,255,0.08);
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 9px;
+  padding:   1px 5px;
+  border-radius: 2px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+.sota-cg-edge.dragging .sota-cg-edge-label {
+  opacity: 1;
+  transition: opacity 0s;
+}
+.sota-cg-edge-l .sota-cg-edge-label,
+.sota-cg-edge-r .sota-cg-edge-label {
+  padding: 1px 5px;
+  transform: translateX(-50%);
+}
+
+.sota-cg-edge-b .sota-cg-edge-label {
+  padding: 1px 5px;
+  transform: translate(-50%, -50%) rotate(-90deg);
+}
+
+.sota-cg-cell {
+  position: absolute;
+  cursor:   pointer;
+  border-right:  1px solid rgba(255,255,255,0.04);
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+.sota-cg-cell:hover {
+  background: rgba(255,255,255,0.03);
+}
+.sota-cg-cell.selected {
+  background: rgba(79,142,247,0.06);
+  outline:    1px dashed rgba(79,142,247,0.5);
+  outline-offset: -1px;
+}
+.sota-cg-cell.drop-hover,
+.sota-cg-cell.drop-target {
+  background: rgba(79,142,247,0.18) !important;
+  outline:    1px solid rgba(79,142,247,0.7);
+  outline-offset: -1px;
+}
+.sota-canvasgrid.sota-cg-preview .sota-cg-cell {
+  border-right: none;
+  border-bottom: none;
+  cursor: default;
+}
+.sota-canvasgrid.sota-cg-preview .sota-cg-cell:hover,
+.sota-canvasgrid.sota-cg-preview .sota-cg-cell.selected {
+  background: transparent;
+  outline: none;
+}
+
+.sota-cg-zone-btns {
+  position: absolute;
+  z-index:  90;
+  pointer-events: none;
+}
+.sota-cg-zone-btns-h {
+  top:    0;
+  left:   18px;
+  right:  18px;
+  height: 18px;
+}
+.sota-cg-zone-btns-v {
+  top:    18px;
+  left:   0;
+  bottom: 0;
+  width:  18px;
+}
+
+.sota-cg-zone-btn {
+  position: absolute;
+  width:    16px;
+  height:   16px;
+  display:  flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size:    11px;
+  color:        transparent;
+  background:   transparent;
+  border:       1px solid transparent;
+  border-radius: 2px;
+  cursor:       pointer;
+  user-select:  none;
+  pointer-events: none;
+  transition:   color 0.1s, border-color 0.1s, background 0.1s;
+}
+.sota-cg-zone-btns-h .sota-cg-zone-btn {
+  top:        1px;
+  transform:  translateX(-50%);
+}
+.sota-cg-zone-btns-v .sota-cg-zone-btn {
+  left:       1px;
+  transform:  translateY(-50%);
+}
+.sota-cg-zone-btn.lit {
+  color: rgba(180,195,215,0.9);
+  border-color: rgba(255,255,255,0.2);
+  pointer-events: auto;
+}
+.sota-cg-zone-btn.active {
+  color: rgba(79,142,247,0.8);
+  border-color: rgba(79,142,247,0.4);
+}
+.sota-cg-zone-btn.lit.active {
+  color: #fff;
+  background: rgba(40,70,130,0.9);
+  border-color: rgba(79,142,247,0.7);
+}
+.sota-cg-zone-btn.lit:hover {
+  background: rgba(255,255,255,0.08);
+}
+.sota-cg-zone-btn.lit.active:hover {
+  background: rgba(40,70,130,1);
+}
+
+.sota-cg-zone-badges {
+  position: absolute;
+  inset:    0;
+  pointer-events: none;
+  z-index:  5;
+}
+.sota-cg-zone-badge {
+  position: absolute;
+  background: rgba(40,46,58,0.95);
+  color:      rgba(180,190,205,0.9);
+  border:     1px solid rgba(255,255,255,0.08);
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size:  9px;
+  padding:    1px 5px;
+  border-radius: 9999px;
+  white-space: nowrap;
+  transform:   translateX(-50%);
+  opacity:     0;
+  transition:  opacity 0.1s;
+}
+.sota-cg-zone-badge-h {
+  transform: translateY(-50%);
+}
+.sota-cg-zone-badge.lit {
+  opacity: 1;
+}
+
+.sota-cg-widgets {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+}
+.sota-cg-widgets > * { pointer-events: auto; }
+
+.sota-cg-widget {
+  position: absolute;
+  border: 1px dashed rgba(79,142,247,0.35);
+  border-radius: 2px;
+  cursor: grab;
+  user-select: none;
+  box-sizing: border-box;
+}
+.sota-cg-widget:hover {
+  border-color: rgba(79,142,247,0.7);
+}
+.sota-cg-widget.dragging {
+  opacity: 0.4;
+  cursor: grabbing;
+}
+
+.sota-cg-widget-delete {
+  position: absolute;
+  top:     2px;
+  right:   2px;
+  width:   14px;
+  height:  14px;
+  background: transparent;
+  color:   rgba(220, 100, 100, 0.7);
+  font-size: 14px;
+  line-height: 14px;
+  text-align: center;
+  font-weight: 300;
+  cursor:  pointer;
+  border-radius: 2px;
+  z-index: 11;
+  opacity: 0;
+  transition: opacity 0.1s ease, color 0.1s ease, background 0.1s ease;
+  user-select: none;
+}
+.sota-cg-widget:hover .sota-cg-widget-delete {
+  opacity: 1;
+}
+.sota-cg-widget-delete:hover {
+  color: rgba(255, 110, 110, 1);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.sota-cg-widget-hide {
+  position: absolute;
+  top:    2px;
+  left:   2px;
+  width:  16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color:  rgba(150, 170, 210, 0.75);
+  cursor: pointer;
+  border-radius: 2px;
+  z-index: 11;
+  opacity: 0;
+  transition: opacity 0.1s ease, color 0.1s ease, background 0.1s ease;
+}
+.sota-cg-widget:hover .sota-cg-widget-hide { opacity: 1; }
+.sota-cg-widget-hide:hover {
+  color: rgba(180, 200, 245, 1);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.sota-cg-widget.selected {
+  border-color: rgba(79,142,247,0.85);
+  box-shadow: 0 0 0 1px rgba(79,142,247,0.35);
+}
+
+.sota-cg-widget-content {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+.sota-cg-widget-shield {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  cursor: grab;
+}
+.sota-canvasgrid.sota-cg-preview .sota-cg-widget-shield { pointer-events: none; }
+.sota-canvasgrid.sota-cg-preview .sota-cg-widget { border-color: transparent; cursor: default; }
+.sota-canvasgrid.sota-cg-preview .sota-cg-widget:hover { border-color: transparent; }
+.sota-canvasgrid.sota-cg-preview .sota-cg-widget.selected { border-color: transparent; box-shadow: none; }
+.sota-canvasgrid.sota-cg-preview .sota-cg-widget-hide,
+.sota-canvasgrid.sota-cg-preview .sota-cg-widget-delete,
+.sota-canvasgrid.sota-cg-preview .sota-cg-widget-resize { display: none !important; }
+.sota-cg-widget-content > * {
+  width: 100% !important;
+  height: 100% !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+}
+
+.sota-cg-widget-resize {
+  position: absolute;
+  right:  0;
+  bottom: 0;
+  width:  16px;
+  height: 16px;
+  cursor: nwse-resize;
+  z-index: 10;
+  line-height: 0;
+}
+.sota-cg-widget-resize svg {
+  display: block;
+}
+.sota-cg-widget-resize:hover svg path {
+  stroke: rgba(255,255,255,1);
+}
+
+.sota-cg-guide {
+  position: absolute;
+  z-index:  3;
+}
+.sota-cg-guide-v {
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: repeating-linear-gradient(
+    180deg,
+    rgba(160,168,185,0.55) 0 6px,
+    transparent 6px 10px
+  );
+  cursor: e-resize;
+}
+.sota-cg-guide-h {
+  left: 0; right: 0;
+  height: 1px;
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(160,168,185,0.55) 0 6px,
+    transparent 6px 10px
+  );
+  cursor: n-resize;
+}
+.sota-cg-guide::before {
+  content: '';
+  position: absolute;
+}
+.sota-cg-guide-v::before { top: 0; bottom: 0; left: -3px; width: 7px;  cursor: e-resize; }
+.sota-cg-guide-h::before { left: 0; right: 0; top: -3px; height: 7px;  cursor: n-resize; }
+.sota-cg-guide-dragging {
+  background: repeating-linear-gradient(
+    180deg,
+    rgba(190,200,215,0.9) 0 6px,
+    transparent 6px 10px
+  ) !important;
+  z-index: 10;
+}
+.sota-cg-guide-h.sota-cg-guide-dragging {
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(190,200,215,0.9) 0 6px,
+    transparent 6px 10px
+  ) !important;
+}

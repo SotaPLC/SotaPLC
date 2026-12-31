@@ -1,0 +1,25 @@
+main null "map" 1
+CLASS 86 0="map" 2="web" 3="UI" 6=false
+CLASS 87 0="map.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="value" 1=""
+CLASS 89 0="map" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="R" 1="change" 2="rlink"
+CLASS 88 0="T" 1="value" 2="var"
+CLASS 88 0="B" 1="text" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #11 .0
+CLASS 92 0="id" 1=39
+WIRE l #11 .0 #12 .0
+CLASS 92 0="T" 2="["
+WIRE l #11 .0 #13 .0
+CLASS 92 1="value"
+WIRE l #13 .0 #14 .0
+CLASS 92 0="B" 2="["
+WIRE l #11 .0 #15 .0
+CLASS 92 1="text"
+WIRE l #15 .0 #16 .0
+CLASS 92 0="extra" 1=true
+WIRE l #11 .0 #17 .0

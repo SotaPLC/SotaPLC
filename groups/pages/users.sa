@@ -1,0 +1,98 @@
+main null "users" 1
+CHANGE #0 0="Користувачі — Sota SK" 1="Користувачі" 3=2000 4=false 6=3 7=4 8=3 9=4
+CLASS col 1=12 2=12 3=12
+CLASS col 1=280
+CLASS col 1=170 2=170 3=170
+CLASS col 1=12 2=12 3=12
+CLASS row 1=12 2=12 3=12
+CLASS row 1=36 2=36 3=36
+CLASS row 1=48 2=48 3=48
+CLASS row 1=36 2=36 3=36
+CLASS row 1=110 2=72
+CLASS row 1=48 2=48 3=48
+CLASS row 1=48 2=48 3=48
+CLASS row 1=36 2=36 3=36
+CLASS row 1=150 2=96
+CLASS row 1=48 2=48 3=48
+CLASS row 1=52 2=52 3=52
+CLASS row 1=12 2=12 3=12
+CLASS cell 1=1 2=1
+CLASS cell 1=2 2=1
+CLASS cell 1=1 2=2 3=2
+CLASS cell 1=1 2=3 3=2
+CLASS cell 1=1 2=4 3=2
+CLASS cell 1=1 2=5 3=2
+CLASS cell 1=1 2=6
+CLASS cell 1=2 2=6
+CLASS cell 1=1 2=7 3=2
+CLASS cell 1=1 2=8 3=2
+CLASS cell 1=1 2=9
+CLASS cell 1=2 2=9
+CLASS cell 1=1 2=10 3=2
+CLASS label 0=#17 1="@users" 2="h"
+CLASS click 0=#18 1="← Налаштування" 2="btn"
+CLASS go 0="/options/#users"
+CLASS switch 0=#19 3="Дозволити реєстрацію зі сторінки входу"
+CLASS label 0=#20 1="Чекають підтвердження" 2="h"
+CLASS list 0=#21 2="ask"
+CLASS choice 0=#22 1="user=user;admin=admin" 2="fill hide"
+CLASS click 0=#23 1="Підтвердити" 2="btn primary hide"
+CLASS click 0=#24 1="Відхилити" 2="btn hide"
+CLASS label 0=#25 1="Мають доступ" 2="h"
+CLASS list 0=#26
+CLASS input 0=#27 1="Новий пароль вибраного користувача" 2=1
+CLASS click 0=#28 1="Змінити пароль" 2="btn primary hide"
+CLASS label 0=#29 1="Виберіть рядок у переліку" 2="muted mid"
+WIRE v #0 .0 #40 .1
+WIRE v #0 .1 #35 .1
+WIRE v #0 .2 #33 .1
+WIRE l #0 .0 #43 .64
+CHANGE #47 1="@saved" 2="muted mid"
+WIRE l #0 .0 #37 .64
+CHANGE #48 2="btn primary hide"
+WIRE l #0 .0 #38 .64
+CHANGE #49 2="btn hide"
+WIRE l #0 .0 #36 .64
+CHANGE #50 2="fill hide"
+WIRE l #0 .0 #42 .64
+CHANGE #51 2="btn primary hide"
+WIRE l #0 .0 #41 .64
+CHANGE #52 3=""
+WIRE l #0 .1 #43 .64
+CHANGE #53 1="@denied" 2="err mid"
+WIRE l #0 .2 #43 .64
+CHANGE #54 1="@baduser" 2="err mid small"
+WIRE l #31 .0 #32 .0
+WIRE v #33 .1 #0 .3
+WIRE l #33 .0 #0 .3
+WIRE v #35 .4 #0 .0
+WIRE v #35 .5 #36 .3
+WIRE v #35 .5 #36 .320
+CHANGE #60 2="fill"
+WIRE l #35 .0 #38 .64
+CHANGE #61 2="btn"
+WIRE l #35 .0 #37 .64
+CHANGE #62 2="btn primary hide"
+WIRE l #35 .0 #42 .64
+CHANGE #63 2="btn primary hide"
+WIRE l #35 .0 #43 .64
+CHANGE #64 1="Виберіть групу — з'явиться «Підтвердити»" 2="muted mid"
+WIRE v #36 .3 #0 .1
+WIRE l #36 .0 #37 .64
+CHANGE #66 2="btn primary"
+WIRE l #37 .0 #0 .1
+WIRE l #38 .0 #0 .2
+WIRE v #40 .4 #0 .0
+WIRE v #40 .5 #0 .1
+WIRE l #40 .0 #42 .64
+CHANGE #71 2="btn primary"
+WIRE l #40 .0 #36 .64
+CHANGE #72 2="fill hide"
+WIRE l #40 .0 #37 .64
+CHANGE #73 2="btn primary hide"
+WIRE l #40 .0 #38 .64
+CHANGE #74 2="btn hide"
+WIRE l #40 .0 #43 .64
+CHANGE #75 1="Новий пароль — від 6 знаків" 2="muted mid"
+WIRE v #41 .3 #0 .2
+WIRE l #42 .0 #0 .0

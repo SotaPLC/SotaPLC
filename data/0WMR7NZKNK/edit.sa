@@ -1,0 +1,39 @@
+CLASS desc 3="Device"
+CLASS field 0="pin" 1="Порт лінії" 2="port" 3=-1 4="Лінія 1-Wire з карти плати; на одній лінії — кілька датчиків."
+CLASS item 0="port" 2="["
+WIRE l #2 .0 #3 .0
+CLASS item 1="bus"
+WIRE l #3 .0 #4 .0
+CLASS field 0="rom" 1="Датчик" 2="owdevice" 3="" 4="Знайдені на лінії датчики; «Шукати датчики…» — вікно пошуку." 10="ds18b20"
+CLASS field 0="period" 1="Період виміру, мс (не менше 1000)" 2="number" 3=10000 5=1000 6=86400000
+CLASS field 0="bits" 1="Роздільність" 2="select" 3="12"
+CLASS variant 0="12" 1="0,0625 °C · 750 мс"
+WIRE l #7 .0 #8 .0
+CLASS variant 0="11" 1="0,125 °C · 375 мс"
+WIRE l #7 .0 #9 .0
+CLASS variant 0="10" 1="0,25 °C · 188 мс"
+WIRE l #7 .0 #10 .0
+CLASS variant 0="9" 1="0,5 °C · 94 мс"
+WIRE l #7 .0 #11 .0
+CLASS item 0="hidden" 2="["
+WIRE l #1 .0 #12 .0
+CLASS item 1="scan"
+WIRE l #12 .0 #13 .0
+CLASS item 0="debug" 2="{"
+WIRE l #1 .0 #14 .0
+CLASS item 0="lamp" 1="ok"
+WIRE l #14 .0 #15 .0
+CLASS item 0="values" 2="["
+WIRE l #14 .0 #16 .0
+CLASS item 1="temp"
+WIRE l #16 .0 #17 .0
+CLASS item 0="units" 2="{"
+WIRE l #14 .0 #18 .0
+CLASS item 0="temp" 1=" °C"
+WIRE l #18 .0 #19 .0
+CLASS item 0="level" 1=1
+WIRE l #1 .0 #20 .0
+CLASS item 1="read"
+WIRE l #12 .0 #21 .0
+CLASS item 1="onFail"
+WIRE l #12 .0 #22 .0

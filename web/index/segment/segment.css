@@ -1,0 +1,42 @@
+.sota-segment {
+  display: inline-flex;
+  vertical-align: middle;
+  height: calc(3.7 * var(--u, 4px));
+  border: 1px solid var(--border-2, #c4cbcc);
+  border-radius: var(--radius, 4px);
+  overflow: hidden;
+  margin: 0 calc(0.5 * var(--u, 4px));
+}
+
+.sota-seg-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 calc(1.7 * var(--u, 4px));
+  background: var(--surface, #fff);
+  border: none;
+  color: var(--text-2, #5a646a);
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  cursor: pointer;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.sota-seg-btn + .sota-seg-btn {
+  border-left: 1px solid var(--border-2, #c4cbcc);
+}
+
+.sota-seg-btn:hover {
+  color: var(--text, #181d21);
+}
+
+.sota-seg-btn.active {
+  background: var(--accent-weak, #e3efe9);
+  color: var(--accent, #2f6b5a);
+  font-weight: 600;
+  box-shadow: none;
+}

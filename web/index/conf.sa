@@ -1,0 +1,1248 @@
+main null "agree" 1
+CLASS 86 0="agree" 2="web" 3="UI"
+CLASS 87 0="agree.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="text" 1=""
+CLASS 89 0="need" 1=true
+CLASS 89 0="value" 1=false
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="pass" 2="fn"
+CLASS 88 0="R" 1="yes" 2="rlink"
+CLASS 88 0="R" 1="no" 2="rlink"
+CLASS 88 0="R" 1="held" 2="rlink"
+CLASS 88 0="R" 1="free" 2="rlink"
+CLASS 88 0="T" 1="need" 2="var"
+CLASS 88 0="T" 1="value" 2="var"
+CLASS 88 0="B" 1="value" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #17 .0
+CLASS 92 0="id" 1=210
+WIRE l #17 .0 #18 .0
+CLASS 92 0="T" 2="["
+WIRE l #17 .0 #19 .0
+CLASS 92 1="need"
+WIRE l #19 .0 #20 .0
+CLASS 92 1="value"
+WIRE l #19 .0 #21 .0
+CLASS 92 0="B" 2="["
+WIRE l #17 .0 #22 .0
+CLASS 92 1="value"
+WIRE l #22 .0 #23 .0
+CLASS 92 0="extra" 1=true
+WIRE l #17 .0 #24 .0
+main null "box" 1
+CLASS 86 0="box" 2="web" 3="UI"
+CLASS 87 0="box.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="cls" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #7 .0
+CLASS 92 0="id" 1=24
+WIRE l #7 .0 #8 .0
+main null "canvasbutton" 1
+CLASS 86 0="canvasbutton" 2="web" 3="Debug" 5="Кнопка"
+CLASS 87 0="canvasbutton.js"
+CLASS 87 0="canvasbutton.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="label" 1="Пуск"
+CLASS 88 0="L" 1="insert" 2="fn" 3=false
+CLASS 88 0="L" 1="update" 2="fn" 3=false
+CLASS 88 0="L" 1="fire" 2="fn" 3=false
+CLASS 88 0="L" 1="fail" 2="fn" 3=false
+CLASS 88 0="R" 1="click" 2="rlink"
+CLASS 92 0="size" 2="["
+WIRE l #1 .0 #11 .0
+CLASS 92 1=9
+WIRE l #11 .0 #12 .0
+CLASS 92 1=3
+WIRE l #11 .0 #13 .0
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #14 .0
+CLASS 92 0="extra" 1=true
+WIRE l #14 .0 #15 .0
+main null "canvaschart" 1
+CLASS 86 0="canvaschart" 2="web" 3="Debug" 5="Графік" 4="label" 7=true
+CLASS 87 0="canvaschart.js"
+CLASS 87 0="canvaschart.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="label" 1=""
+CLASS 89 0="unit" 1=""
+CLASS 89 0="span" 1=60
+CLASS 89 0="max" 1=""
+CLASS 89 0="min" 1=""
+CLASS 88 0="L" 1="insert" 2="fn" 3=false
+CLASS 88 0="L" 1="update" 2="fn" 3=false
+CLASS 88 0="L" 1="set" 2="fn"
+CLASS 88 0="L" 1="clear" 2="fn" 3=false
+CLASS 88 0="L" 1="stale" 2="fn" 3=false
+CLASS 88 0="T" 1="value" 2="var" 3=false
+CLASS 92 0="size" 2="["
+WIRE l #1 .0 #16 .0
+CLASS 92 1=17
+WIRE l #16 .0 #17 .0
+CLASS 92 1=9
+WIRE l #16 .0 #18 .0
+CLASS 92 0="minsize" 2="["
+WIRE l #1 .0 #19 .0
+CLASS 92 1=9
+WIRE l #19 .0 #20 .0
+CLASS 92 1=5
+WIRE l #19 .0 #21 .0
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #22 .0
+CLASS 92 0="extra" 1=true
+WIRE l #22 .0 #23 .0
+main null "canvasgrid" 1
+CLASS 86 0="canvasgrid" 1="ide.canvasgrid" 2="web" 3="Layout"
+CLASS 87 0="canvasgrid.js"
+CLASS 87 0="canvasgrid.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="guides" 2="{"
+CLASS 92 0="v" 2="["
+WIRE l #5 .0 #6 .0
+CLASS 92 0="h" 2="["
+WIRE l #5 .0 #7 .0
+CLASS 89 0="edges" 1=null
+CLASS 89 0="schema" 1=""
+CLASS 89 0="target_group" 1=null
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="setEdges" 2="fn"
+CLASS 88 0="L" 1="setDevice" 2="fn"
+CLASS 88 0="L" 1="undo" 2="fn"
+CLASS 88 0="L" 1="redo" 2="fn"
+CLASS 88 0="L" 1="saveSnapshot" 2="fn"
+CLASS 88 0="L" 1="loadSnapshot" 2="fn"
+CLASS 88 0="L" 1="addWidget" 2="fn"
+CLASS 88 0="L" 1="removeWidget" 2="fn"
+CLASS 88 0="L" 1="setZoneConstraint" 2="fn"
+CLASS 88 0="L" 1="resetZoneConstraint" 2="fn"
+CLASS 88 0="L" 1="toggleGuides" 2="fn"
+CLASS 88 0="L" 1="togglePreview" 2="fn"
+CLASS 88 0="L" 1="restoreWidget" 2="fn"
+CLASS 88 0="L" 1="setWidgetVisible" 2="fn"
+CLASS 88 0="L" 1="deleteSnapshot" 2="fn"
+CLASS 88 0="R" 1="change" 2="rlink"
+CLASS 88 0="R" 1="select" 2="rlink"
+CLASS 88 0="R" 1="drop" 2="rlink"
+CLASS 88 0="R" 1="hidden" 2="rlink"
+main null "canvasinput" 1
+CLASS 86 0="canvasinput" 2="web" 3="Debug" 5="Поле вводу" 4="label"
+CLASS 87 0="canvasinput.js"
+CLASS 87 0="canvasinput.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="label" 1=""
+CLASS 89 0="placeholder" 1=""
+CLASS 89 0="numeric" 1=false
+CLASS 88 0="L" 1="insert" 2="fn" 3=false
+CLASS 88 0="L" 1="update" 2="fn" 3=false
+CLASS 88 0="L" 1="fail" 2="fn" 3=false
+CLASS 88 0="R" 1="send" 2="rlink"
+CLASS 92 0="size" 2="["
+WIRE l #1 .0 #12 .0
+CLASS 92 1=15
+WIRE l #12 .0 #13 .0
+CLASS 92 1=3
+WIRE l #12 .0 #14 .0
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #15 .0
+CLASS 92 0="extra" 1=true
+WIRE l #15 .0 #16 .0
+main null "canvasjoystick" 1
+CLASS 86 0="canvasjoystick" 2="web" 3="Debug" 5="Джойстик" 4="label"
+CLASS 87 0="canvasjoystick.js"
+CLASS 87 0="canvasjoystick.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="label" 1=""
+CLASS 89 0="rate" 1=100
+CLASS 88 0="L" 1="insert" 2="fn" 3=false
+CLASS 88 0="L" 1="update" 2="fn" 3=false
+CLASS 88 0="L" 1="fail" 2="fn" 3=false
+CLASS 88 0="R" 1="x" 2="rlink"
+CLASS 88 0="R" 1="y" 2="rlink"
+CLASS 92 0="size" 2="["
+WIRE l #1 .0 #12 .0
+CLASS 92 1=9
+WIRE l #12 .0 #13 .0
+CLASS 92 1=9
+WIRE l #12 .0 #14 .0
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #15 .0
+CLASS 92 0="extra" 1=true
+WIRE l #15 .0 #16 .0
+CLASS 92 0="latest" 2="["
+WIRE l #1 .0 #17 .0
+CLASS 92 1="x"
+WIRE l #17 .0 #18 .0
+CLASS 92 1="y"
+WIRE l #17 .0 #19 .0
+main null "canvaslamp" 1
+CLASS 86 0="canvaslamp" 2="web" 3="Debug" 5="Лампа" 4="label"
+CLASS 87 0="canvaslamp.js"
+CLASS 87 0="canvaslamp.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="label" 1=""
+CLASS 88 0="L" 1="insert" 2="fn" 3=false
+CLASS 88 0="L" 1="update" 2="fn" 3=false
+CLASS 88 0="L" 1="toggle" 2="fn"
+CLASS 88 0="L" 1="set" 2="fn" 3=false
+CLASS 88 0="L" 1="on" 2="fn" 3=false
+CLASS 88 0="L" 1="off" 2="fn" 3=false
+CLASS 88 0="L" 1="stale" 2="fn" 3=false
+CLASS 92 0="size" 2="["
+WIRE l #1 .0 #13 .0
+CLASS 92 1=5
+WIRE l #13 .0 #14 .0
+CLASS 92 1=5
+WIRE l #13 .0 #15 .0
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #16 .0
+CLASS 92 0="extra" 1=true
+WIRE l #16 .0 #17 .0
+main null "canvasslider" 1
+CLASS 86 0="canvasslider" 2="web" 3="Debug" 5="Повзунок" 4="label"
+CLASS 87 0="canvasslider.js"
+CLASS 87 0="canvasslider.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="label" 1=""
+CLASS 89 0="min" 1=0
+CLASS 89 0="max" 1=100
+CLASS 89 0="step" 1=1
+CLASS 89 0="value" 1=0
+CLASS 88 0="L" 1="insert" 2="fn" 3=false
+CLASS 88 0="L" 1="update" 2="fn" 3=false
+CLASS 88 0="L" 1="set" 2="fn" 3=false
+CLASS 88 0="L" 1="fail" 2="fn" 3=false
+CLASS 88 0="R" 1="change" 2="rlink"
+CLASS 92 0="size" 2="["
+WIRE l #1 .0 #15 .0
+CLASS 92 1=15
+WIRE l #15 .0 #16 .0
+CLASS 92 1=3
+WIRE l #15 .0 #17 .0
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #18 .0
+CLASS 92 0="extra" 1=true
+WIRE l #18 .0 #19 .0
+CLASS 92 0="latest" 2="["
+WIRE l #1 .0 #20 .0
+CLASS 92 1="change"
+WIRE l #20 .0 #21 .0
+main null "canvasswitch" 1
+CLASS 86 0="canvasswitch" 2="web" 3="Debug" 5="Перемикач" 4="label"
+CLASS 87 0="canvasswitch.js"
+CLASS 87 0="canvasswitch.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="label" 1=""
+CLASS 89 0="checked" 1=false
+CLASS 88 0="L" 1="insert" 2="fn" 3=false
+CLASS 88 0="L" 1="update" 2="fn" 3=false
+CLASS 88 0="L" 1="set" 2="fn" 3=false
+CLASS 88 0="L" 1="fail" 2="fn" 3=false
+CLASS 88 0="L" 1="done" 2="fn" 3=false
+CLASS 88 0="R" 1="change" 2="rlink"
+CLASS 88 0="R" 1="on" 2="rlink" 3=false
+CLASS 88 0="R" 1="off" 2="rlink" 3=false
+CLASS 92 0="size" 2="["
+WIRE l #1 .0 #15 .0
+CLASS 92 1=9
+WIRE l #15 .0 #16 .0
+CLASS 92 1=3
+WIRE l #15 .0 #17 .0
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #18 .0
+CLASS 92 0="extra" 1=true
+WIRE l #18 .0 #19 .0
+main null "choice" 1
+CLASS 86 0="choice" 2="web" 3="UI"
+CLASS 87 0="choice.js"
+CLASS 87 0="choice.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="items" 1="0=Вимкнена;1=Увімкнена;2=Робоча"
+CLASS 89 0="cls" 1=""
+CLASS 89 0="value" 1=""
+CLASS 89 0="store" 1=""
+CLASS 89 0="role" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="set" 2="fn"
+CLASS 88 0="R" 1="change" 2="rlink"
+CLASS 88 0="T" 1="value" 2="var"
+CLASS 88 0="T" 1="items" 2="var"
+CLASS 88 0="T" 1="role" 2="var"
+CLASS 88 0="B" 1="value" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #18 .0
+CLASS 92 0="id" 1=66
+WIRE l #18 .0 #19 .0
+CLASS 92 0="T" 2="["
+WIRE l #18 .0 #20 .0
+CLASS 92 1="value"
+WIRE l #20 .0 #21 .0
+CLASS 92 1="items"
+WIRE l #20 .0 #22 .0
+CLASS 92 1="role"
+WIRE l #20 .0 #23 .0
+CLASS 92 0="B" 2="["
+WIRE l #18 .0 #24 .0
+CLASS 92 1="value"
+WIRE l #24 .0 #25 .0
+CLASS 92 0="V" 2="["
+WIRE l #18 .0 #26 .0
+CLASS 92 1="change"
+WIRE l #26 .0 #27 .0
+CLASS 92 0="extra" 1=true
+WIRE l #18 .0 #28 .0
+main null "circuit" 1
+CLASS 86 0="circuit" 2="web" 3="UI"
+CLASS 87 0="circuit.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="cls" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #7 .0
+CLASS 92 0="id" 1=47
+WIRE l #7 .0 #8 .0
+main null "click" 1
+CLASS 86 0="click" 2="web" 3="UI"
+CLASS 87 0="click.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="text" 1=""
+CLASS 89 0="cls" 1=""
+CLASS 89 0="form" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="R" 1="press" 2="rlink"
+CLASS 88 0="T" 1="text" 2="var"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #11 .0
+CLASS 92 0="id" 1=27
+WIRE l #11 .0 #12 .0
+CLASS 92 0="T" 2="["
+WIRE l #11 .0 #13 .0
+CLASS 92 1="text"
+WIRE l #13 .0 #14 .0
+main null "clock" 1
+CLASS 86 0="clock" 2="web" 3="UI"
+CLASS 87 0="clock.js"
+CLASS 87 0="clock.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="cls" 1=""
+CLASS 89 0="short" 1=false
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="set" 2="fn"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #10 .0
+CLASS 92 0="id" 1=29
+WIRE l #10 .0 #11 .0
+main null "comment" 1
+CLASS 86 0="comment" 2="web" 3="Debug" 5="Опис" 4="label" 7=true 9=true 10=true
+CLASS 87 0="comment.js"
+CLASS 87 0="comment.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="label" 1=""
+CLASS 89 0="doc" 1=""
+CLASS 88 0="L" 1="insert" 2="fn" 3=false
+CLASS 88 0="L" 1="update" 2="fn" 3=false
+CLASS 88 0="L" 1="set" 2="fn" 3=false
+CLASS 88 0="L" 1="pick" 2="fn" 3=false
+CLASS 88 0="L" 1="paste" 2="fn" 3=false
+CLASS 88 0="L" 1="offer" 2="fn" 3=false
+CLASS 88 0="L" 1="done" 2="fn" 3=false
+CLASS 88 0="L" 1="fail" 2="fn" 3=false
+CLASS 88 0="R" 1="open" 2="rlink" 3=false
+CLASS 88 0="R" 1="save" 2="rlink" 3=false
+CLASS 88 0="R" 1="image" 2="rlink" 3=false
+CLASS 88 0="R" 1="entities" 2="rlink" 3=false
+CLASS 92 0="size" 2="["
+WIRE l #1 .0 #19 .0
+CLASS 92 1=56
+WIRE l #19 .0 #20 .0
+CLASS 92 1=28
+WIRE l #19 .0 #21 .0
+CLASS 92 0="minsize" 2="["
+WIRE l #1 .0 #22 .0
+CLASS 92 1=20
+WIRE l #22 .0 #23 .0
+CLASS 92 1=10
+WIRE l #22 .0 #24 .0
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #25 .0
+CLASS 92 0="extra" 1=true
+WIRE l #25 .0 #26 .0
+main null "cond" 1
+CLASS 86 0="cond" 2="web" 3="UI" 6=false
+CLASS 87 0="cond.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="value" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="R" 1="yes" 2="rlink"
+CLASS 88 0="R" 1="no" 2="rlink"
+CLASS 88 0="T" 1="value" 2="var"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #10 .0
+CLASS 92 0="id" 1=36
+WIRE l #10 .0 #11 .0
+CLASS 92 0="T" 2="["
+WIRE l #10 .0 #12 .0
+CLASS 92 1="value"
+WIRE l #12 .0 #13 .0
+main null "console" 1
+CLASS 86 0="console" 1="debug.console" 2="web" 3="Debug"
+CLASS 87 0="console.js"
+CLASS 89 0="address" 1="console"
+CLASS 88 0="L" 1="insert" 2="fn" 3=false
+CLASS 88 0="B" 1="out" 2="bvalue" 3=false
+main null "debug" 1
+CLASS 86 0="debug" 2="web" 3="Debug" 5="Шина" 4="label" 7=true 8=true
+CLASS 87 0="debug.js"
+CLASS 87 0="debug.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="label" 1=""
+CLASS 89 0="limit" 1=20
+CLASS 88 0="L" 1="insert" 2="fn" 3=false
+CLASS 88 0="L" 1="update" 2="fn" 3=false
+CLASS 88 0="L" 1="log" 2="fn" 3=false
+CLASS 88 0="L" 1="clear" 2="fn" 3=false
+CLASS 88 0="L" 1="stale" 2="fn" 3=false
+CLASS 92 0="size" 2="["
+WIRE l #1 .0 #12 .0
+CLASS 92 1=25
+WIRE l #12 .0 #13 .0
+CLASS 92 1=13
+WIRE l #12 .0 #14 .0
+CLASS 92 0="minsize" 2="["
+WIRE l #1 .0 #15 .0
+CLASS 92 1=13
+WIRE l #15 .0 #16 .0
+CLASS 92 1=5
+WIRE l #15 .0 #17 .0
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #18 .0
+CLASS 92 0="extra" 1=true
+WIRE l #18 .0 #19 .0
+main null "devscan" 1
+CLASS 86 0="devscan" 2="web" 3="UI"
+CLASS 87 0="devscan.js"
+CLASS 87 0="devscan.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="cls" 1=""
+CLASS 89 0="nearby" 1=""
+CLASS 89 0="list" 1=""
+CLASS 89 0="me" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="found" 2="fn"
+CLASS 88 0="L" 1="done" 2="fn"
+CLASS 88 0="L" 1="fail" 2="fn"
+CLASS 88 0="L" 1="rescan" 2="fn"
+CLASS 88 0="R" 1="add" 2="rlink"
+CLASS 88 0="R" 1="scan" 2="rlink"
+CLASS 88 0="R" 1="del" 2="rlink"
+CLASS 88 0="B" 1="name" 2="val"
+CLASS 88 0="B" 1="url" 2="val"
+CLASS 88 0="B" 1="key" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #21 .0
+CLASS 92 0="id" 1=64
+WIRE l #21 .0 #22 .0
+CLASS 92 0="T" 2="["
+WIRE l #21 .0 #23 .0
+CLASS 92 1="nearby"
+WIRE l #23 .0 #24 .0
+CLASS 92 1="list"
+WIRE l #23 .0 #25 .0
+CLASS 92 1="me"
+WIRE l #23 .0 #26 .0
+CLASS 92 0="B" 2="["
+WIRE l #21 .0 #27 .0
+CLASS 92 1="name"
+WIRE l #27 .0 #28 .0
+CLASS 92 1="url"
+WIRE l #27 .0 #29 .0
+CLASS 92 1="key"
+WIRE l #27 .0 #30 .0
+main null "divider" 1
+CLASS 86 0="divider" 1="ui.divider" 2="web" 3="UI"
+CLASS 87 0="divider.js"
+CLASS 87 0="divider.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="direction" 1="vertical"
+CLASS 88 0="L" 1="insert" 2="fn"
+main null "editor" 1
+CLASS 86 0="editor" 1="ide.editor" 2="web" 3="Editor"
+CLASS 87 0="editor.js"
+CLASS 87 0="editor.css"
+CLASS 89 0="target_group" 1=null
+CLASS 89 0="scope_selector" 1=".sota-cg-widget-content"
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="refresh" 2="fn"
+main null "go" 1
+CLASS 86 0="go" 2="web" 3="UI" 6=false
+CLASS 87 0="go.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="url" 1="/"
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="open" 2="fn"
+CLASS 88 0="R" 1="back" 2="rlink"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #9 .0
+CLASS 92 0="id" 1=35
+WIRE l #9 .0 #10 .0
+main null "grid" 1
+CLASS 86 0="grid" 1="ui.grid" 2="web" 3="Layout"
+CLASS 87 0="grid.js"
+CLASS 89 0="parent" 1="body"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="header" 1=null
+CLASS 89 0="left" 1=null
+CLASS 89 0="content" 1=null
+CLASS 89 0="right" 1=null
+CLASS 89 0="footer" 1=null
+CLASS 89 0="z" 1=null
+CLASS 89 0="position" 1="absolute"
+CLASS 88 0="L" 1="insert" 2="fn"
+main null "iconbutton" 1
+CLASS 86 0="iconbutton" 1="ui.iconbutton" 2="web" 3="UI"
+CLASS 87 0="iconbutton.js"
+CLASS 87 0="iconbutton.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="icon" 1="play"
+CLASS 89 0="variant" 1="default"
+CLASS 89 0="size" 1="md"
+CLASS 89 0="round" 1=false
+CLASS 89 0="key" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="setActive" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="R" 1="click" 2="rlink"
+main null "input" 1
+CLASS 86 0="input" 2="web" 3="UI"
+CLASS 87 0="input.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="hint" 1=""
+CLASS 89 0="type" 1=0
+CLASS 89 0="value" 1=""
+CLASS 89 0="cls" 1=""
+CLASS 89 0="rule" 1=""
+CLASS 89 0="form" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="focus" 2="fn"
+CLASS 88 0="R" 1="enter" 2="rlink"
+CLASS 88 0="T" 1="value" 2="var"
+CLASS 88 0="B" 1="value" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #16 .0
+CLASS 92 0="id" 1=26
+WIRE l #16 .0 #17 .0
+CLASS 92 0="T" 2="["
+WIRE l #16 .0 #18 .0
+CLASS 92 1="value"
+WIRE l #18 .0 #19 .0
+CLASS 92 0="B" 2="["
+WIRE l #16 .0 #20 .0
+CLASS 92 1="value"
+WIRE l #20 .0 #21 .0
+main null "inspector" 1
+CLASS 86 0="inspector" 1="ide.inspector" 2="web" 3="Editor"
+CLASS 87 0="inspector.js"
+CLASS 87 0="inspector.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="target_group" 1=null
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="refresh" 2="fn"
+CLASS 88 0="L" 1="setTab" 2="fn"
+CLASS 88 0="R" 1="change" 2="rlink"
+CLASS 88 0="R" 1="visible" 2="rlink"
+main null "label" 1
+CLASS 86 0="label" 2="web" 3="UI"
+CLASS 87 0="label.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="text" 1=""
+CLASS 89 0="cls" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="T" 1="text" 2="var"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #9 .0
+CLASS 92 0="id" 1=25
+WIRE l #9 .0 #10 .0
+CLASS 92 0="T" 2="["
+WIRE l #9 .0 #11 .0
+CLASS 92 1="text"
+WIRE l #11 .0 #12 .0
+main null "lamp" 1
+CLASS 86 0="lamp" 2="web" 3="UI"
+CLASS 87 0="lamp.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="value" 1=false
+CLASS 89 0="text" 1=""
+CLASS 89 0="cls" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="on" 2="fn"
+CLASS 88 0="L" 1="off" 2="fn"
+CLASS 88 0="L" 1="set" 2="fn"
+CLASS 88 0="T" 1="value" 2="var"
+CLASS 88 0="T" 1="text" 2="var"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #14 .0
+CLASS 92 0="id" 1=44
+WIRE l #14 .0 #15 .0
+CLASS 92 0="T" 2="["
+WIRE l #14 .0 #16 .0
+CLASS 92 1="value"
+WIRE l #16 .0 #17 .0
+CLASS 92 1="text"
+WIRE l #16 .0 #18 .0
+CLASS 92 0="extra" 1=true
+WIRE l #14 .0 #19 .0
+main null "list" 1
+CLASS 86 0="list" 2="web" 3="UI"
+CLASS 87 0="list.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="items" 1=""
+CLASS 89 0="view" 1=""
+CLASS 89 0="cls" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="click" 2="fn"
+CLASS 88 0="R" 1="pick" 2="rlink"
+CLASS 88 0="T" 1="items" 2="var"
+CLASS 88 0="B" 1="value" 2="val"
+CLASS 88 0="B" 1="rest" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #14 .0
+CLASS 92 0="id" 1=37
+WIRE l #14 .0 #15 .0
+CLASS 92 0="T" 2="["
+WIRE l #14 .0 #16 .0
+CLASS 92 1="items"
+WIRE l #16 .0 #17 .0
+CLASS 92 0="B" 2="["
+WIRE l #14 .0 #18 .0
+CLASS 92 1="value"
+WIRE l #18 .0 #19 .0
+CLASS 92 1="rest"
+WIRE l #18 .0 #20 .0
+CLASS 92 0="V" 2="["
+WIRE l #14 .0 #21 .0
+CLASS 92 1="pick"
+WIRE l #21 .0 #22 .0
+main null "logiceditor" 1
+CLASS 86 0="logiceditor" 1="ide.logiceditor" 2="web" 3="Editor"
+CLASS 87 0="logiceditor.js"
+CLASS 87 0="logiceditor.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="schema" 1=""
+CLASS 89 0="target_group" 1=null
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="R" 1="change" 2="rlink"
+CLASS 88 0="R" 1="drop" 2="rlink"
+CLASS 88 0="R" 1="dragover" 2="rlink"
+CLASS 88 0="R" 1="dragout" 2="rlink"
+main null "main" 1
+CLASS 86 0="main" 1="system.main" 2="web" 3="System"
+CLASS 87 0="main.js"
+CLASS 87 0="main.css"
+CLASS 87 0="icons.json" 1="lazy"
+CLASS 89 0="address" 1=""
+CLASS 89 0="main_id" 1="app-root"
+CLASS 89 0="header" 1=null
+CLASS 89 0="left" 1=null
+CLASS 89 0="content" 1=null
+CLASS 89 0="right" 1=null
+CLASS 89 0="footer" 1=null
+CLASS 89 0="z" 1=null
+CLASS 89 0="position" 1="static"
+CLASS 89 0="debug" 1=false
+CLASS 89 0="grid" 1=null
+CLASS 89 0="bridge" 1=null
+CLASS 89 0="desk" 1=true
+CLASS 89 0="label" 1=""
+CLASS 89 0="hide" 1=false
+CLASS 89 0="icon" 1=""
+CLASS 88 0="L" 1="insert" 2="fn" 3=false
+CLASS 88 0="L" 1="update" 2="fn" 3=false
+CLASS 88 0="L" 1="debug" 2="fn" 3=false
+CLASS 88 0="L" 1="switchView" 2="fn" 3=false
+CLASS 88 0="L" 1="setLeftView" 2="fn" 3=false
+CLASS 88 0="L" 1="toggleDrawer" 2="fn" 3=false
+CLASS 88 0="L" 1="openScope" 2="fn" 3=false
+CLASS 88 0="L" 1="closeScope" 2="fn" 3=false
+CLASS 88 0="R" 1="r1" 2="rlink" 3=false
+CLASS 88 0="R" 1="r2" 2="rlink" 3=false
+CLASS 88 0="R" 1="r3" 2="rlink" 3=false
+main null "mark" 1
+CLASS 86 0="mark" 2="web" 3="UI"
+CLASS 87 0="mark.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="cls" 1=""
+CLASS 89 0="anim" 1=false
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #8 .0
+CLASS 92 0="id" 1=32
+WIRE l #8 .0 #9 .0
+main null "monitor" 1
+CLASS 86 0="monitor" 2="web" 3="Debug" 5="Монітор" 4="label"
+CLASS 87 0="monitor.js"
+CLASS 87 0="monitor.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="label" 1=""
+CLASS 89 0="unit" 1=""
+CLASS 88 0="L" 1="insert" 2="fn" 3=false
+CLASS 88 0="L" 1="update" 2="fn" 3=false
+CLASS 88 0="L" 1="set" 2="fn"
+CLASS 88 0="L" 1="stale" 2="fn" 3=false
+CLASS 88 0="T" 1="value" 2="var" 3=false
+CLASS 92 0="size" 2="["
+WIRE l #1 .0 #12 .0
+CLASS 92 1=9
+WIRE l #12 .0 #13 .0
+CLASS 92 1=3
+WIRE l #12 .0 #14 .0
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #15 .0
+CLASS 92 0="extra" 1=true
+WIRE l #15 .0 #16 .0
+main null "netmenu" 1
+CLASS 86 0="netmenu" 2="web" 3="UI"
+CLASS 87 0="netmenu.js"
+CLASS 87 0="netmenu.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="cls" 1=""
+CLASS 89 0="ssid" 1=""
+CLASS 89 0="ip" 1=""
+CLASS 89 0="rssi" 1=0
+CLASS 89 0="trial" 1=0
+CLASS 89 0="list" 1=""
+CLASS 89 0="kinds" 1=""
+CLASS 89 0="lock" 1=false
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="lost" 2="fn"
+CLASS 88 0="L" 1="back" 2="fn"
+CLASS 88 0="R" 1="apply" 2="rlink"
+CLASS 88 0="R" 1="scan" 2="rlink"
+CLASS 88 0="R" 1="none" 2="rlink"
+CLASS 88 0="R" 1="skip" 2="rlink"
+CLASS 88 0="R" 1="nolink" 2="rlink"
+CLASS 88 0="R" 1="open" 2="rlink"
+CLASS 88 0="B" 1="name" 2="val"
+CLASS 88 0="B" 1="pass" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #25 .0
+CLASS 92 0="id" 1=63
+WIRE l #25 .0 #26 .0
+CLASS 92 0="T" 2="["
+WIRE l #25 .0 #27 .0
+CLASS 92 1="ssid"
+WIRE l #27 .0 #28 .0
+CLASS 92 1="ip"
+WIRE l #27 .0 #29 .0
+CLASS 92 1="rssi"
+WIRE l #27 .0 #30 .0
+CLASS 92 1="trial"
+WIRE l #27 .0 #31 .0
+CLASS 92 1="list"
+WIRE l #27 .0 #32 .0
+CLASS 92 1="kinds"
+WIRE l #27 .0 #33 .0
+CLASS 92 1="lock"
+WIRE l #27 .0 #34 .0
+CLASS 92 0="B" 2="["
+WIRE l #25 .0 #35 .0
+CLASS 92 1="name"
+WIRE l #35 .0 #36 .0
+CLASS 92 1="pass"
+WIRE l #35 .0 #37 .0
+main null "palette" 1
+CLASS 86 0="palette" 1="ide.palette" 2="web" 3="Editor"
+CLASS 87 0="palette.js"
+CLASS 87 0="palette.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="items" 1=null
+CLASS 89 0="source" 1=null
+CLASS 89 0="filter" 1=null
+CLASS 89 0="exclude" 2="["
+CLASS 89 0="debug" 1=null
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="refresh" 2="fn"
+CLASS 88 0="R" 1="select" 2="rlink"
+CLASS 88 0="R" 1="dragstart" 2="rlink"
+main null "pinout" 1
+CLASS 86 0="pinout" 2="web" 3="UI"
+CLASS 87 0="pinout.js"
+CLASS 87 0="pinout.css"
+CLASS 87 0="nodemcu32s.svg" 1="lazy"
+CLASS 87 0="nodemcu32s.sa" 1="lazy"
+CLASS 87 0="wroom32.svg" 1="lazy"
+CLASS 87 0="wroom32.sa" 1="lazy"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="board" 1="nodemcu32s"
+CLASS 89 0="table" 1=true
+CLASS 89 0="pin" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="R" 1="pick" 2="rlink"
+CLASS 88 0="T" 1="board" 2="var"
+CLASS 88 0="T" 1="pin" 2="var"
+CLASS 88 0="B" 1="pin" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #18 .0
+CLASS 92 0="id" 1=208
+WIRE l #18 .0 #19 .0
+CLASS 92 0="T" 2="["
+WIRE l #18 .0 #20 .0
+CLASS 92 1="board"
+WIRE l #20 .0 #21 .0
+CLASS 92 1="pin"
+WIRE l #20 .0 #22 .0
+CLASS 92 0="B" 2="["
+WIRE l #18 .0 #23 .0
+CLASS 92 1="pin"
+WIRE l #23 .0 #24 .0
+CLASS 92 0="extra" 1=true
+WIRE l #18 .0 #25 .0
+main null "profile" 1
+CLASS 86 0="profile" 2="web" 3="UI"
+CLASS 87 0="profile.js"
+CLASS 87 0="profile.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="cls" 1=""
+CLASS 89 0="user" 1=""
+CLASS 89 0="role" 1=""
+CLASS 89 0="ava" 1=0
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="saved" 2="fn"
+CLASS 88 0="L" 1="wrong" 2="fn"
+CLASS 88 0="L" 1="denied" 2="fn"
+CLASS 88 0="R" 1="change" 2="rlink"
+CLASS 88 0="T" 1="user" 2="var"
+CLASS 88 0="T" 1="role" 2="var"
+CLASS 88 0="T" 1="ava" 2="var"
+CLASS 88 0="B" 1="me" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #19 .0
+CLASS 92 0="id" 1=149
+WIRE l #19 .0 #20 .0
+CLASS 92 0="T" 2="["
+WIRE l #19 .0 #21 .0
+CLASS 92 1="user"
+WIRE l #21 .0 #22 .0
+CLASS 92 1="role"
+WIRE l #21 .0 #23 .0
+CLASS 92 1="ava"
+WIRE l #21 .0 #24 .0
+CLASS 92 0="B" 2="["
+WIRE l #19 .0 #25 .0
+CLASS 92 1="me"
+WIRE l #25 .0 #26 .0
+CLASS 92 0="V" 2="["
+WIRE l #19 .0 #27 .0
+CLASS 92 1="change"
+WIRE l #27 .0 #28 .0
+CLASS 92 0="extra" 1=true
+WIRE l #19 .0 #29 .0
+main null "repo" 1
+CLASS 86 0="repo" 2="web" 3="UI"
+CLASS 87 0="repo.js"
+CLASS 87 0="repo.css"
+CLASS 87 0="web.js" 1="lazy"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="urls" 1=""
+CLASS 89 0="cls" 1=""
+CLASS 89 0="url" 1=""
+CLASS 89 0="pick" 1=""
+CLASS 89 0="repos" 1=""
+CLASS 89 0="note" 1=""
+CLASS 89 0="find" 1=""
+CLASS 89 0="have" 1=""
+CLASS 89 0="sums" 1=""
+CLASS 89 0="mode" 1=""
+CLASS 89 0="used" 1=""
+CLASS 89 0="platform" 1=""
+CLASS 89 0="docs" 1=null
+CLASS 89 0="webs" 1=null
+CLASS 88 0="L" 1="insert" 2="fn" 3=false
+CLASS 88 0="L" 1="update" 2="fn" 3=false
+CLASS 88 0="L" 1="load" 2="fn"
+CLASS 88 0="L" 1="choose" 2="fn"
+CLASS 88 0="L" 1="fetch" 2="fn"
+CLASS 88 0="L" 1="add" 2="fn"
+CLASS 88 0="L" 1="del" 2="fn"
+CLASS 88 0="L" 1="done" 2="fn"
+CLASS 88 0="L" 1="fail" 2="fn"
+CLASS 88 0="R" 1="plug" 2="rlink"
+CLASS 88 0="R" 1="save" 2="rlink"
+CLASS 88 0="R" 1="drop" 2="rlink"
+CLASS 88 0="R" 1="relink" 2="rlink"
+CLASS 88 0="T" 1="urls" 2="var"
+CLASS 88 0="T" 1="url" 2="var"
+CLASS 88 0="T" 1="pick" 2="var"
+CLASS 88 0="T" 1="find" 2="var"
+CLASS 88 0="T" 1="have" 2="var"
+CLASS 88 0="T" 1="sums" 2="var"
+CLASS 88 0="T" 1="used" 2="var"
+CLASS 88 0="T" 1="docs" 2="var"
+CLASS 88 0="T" 1="webs" 2="var"
+CLASS 88 0="B" 1="repos" 2="val"
+CLASS 88 0="B" 1="note" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #44 .0
+CLASS 92 0="id" 1=57
+WIRE l #44 .0 #45 .0
+CLASS 92 0="T" 2="["
+WIRE l #44 .0 #46 .0
+CLASS 92 1="urls"
+WIRE l #46 .0 #47 .0
+CLASS 92 1="url"
+WIRE l #46 .0 #48 .0
+CLASS 92 1="pick"
+WIRE l #46 .0 #49 .0
+CLASS 92 1="find"
+WIRE l #46 .0 #50 .0
+CLASS 92 1="have"
+WIRE l #46 .0 #51 .0
+CLASS 92 1="sums"
+WIRE l #46 .0 #52 .0
+CLASS 92 1="used"
+WIRE l #46 .0 #53 .0
+CLASS 92 1="docs"
+WIRE l #46 .0 #54 .0
+CLASS 92 1="webs"
+WIRE l #46 .0 #55 .0
+main null "rows" 1
+CLASS 86 0="rows" 2="web" 3="UI"
+CLASS 87 0="rows.js"
+CLASS 87 0="rows.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="data" 1=""
+CLASS 89 0="cols" 1="Значення"
+CLASS 89 0="hint" 1=""
+CLASS 89 0="cls" 1=""
+CLASS 89 0="pick" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="set" 2="fn"
+CLASS 88 0="L" 1="clear" 2="fn"
+CLASS 88 0="R" 1="change" 2="rlink"
+CLASS 88 0="T" 1="data" 2="var"
+CLASS 88 0="B" 1="value" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #17 .0
+CLASS 92 0="id" 1=65
+WIRE l #17 .0 #18 .0
+CLASS 92 0="T" 2="["
+WIRE l #17 .0 #19 .0
+CLASS 92 1="data"
+WIRE l #19 .0 #20 .0
+CLASS 92 0="B" 2="["
+WIRE l #17 .0 #21 .0
+CLASS 92 1="value"
+WIRE l #21 .0 #22 .0
+CLASS 92 0="V" 2="["
+WIRE l #17 .0 #23 .0
+CLASS 92 1="change"
+WIRE l #23 .0 #24 .0
+CLASS 92 0="extra" 1=true
+WIRE l #17 .0 #25 .0
+main null "segment" 1
+CLASS 86 0="segment" 1="ui.segment" 2="web" 3="UI"
+CLASS 87 0="segment.js"
+CLASS 87 0="segment.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="items" 2="["
+CLASS 89 0="active" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="setActive" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="R" 1="change" 2="rlink"
+main null "select" 1
+CLASS 86 0="select" 2="web" 3="UI"
+CLASS 87 0="select.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="options" 1=""
+CLASS 89 0="store" 1=""
+CLASS 89 0="cls" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="R" 1="change" 2="rlink"
+CLASS 88 0="T" 1="value" 2="var"
+CLASS 88 0="T" 1="options" 2="var"
+CLASS 88 0="B" 1="value" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #13 .0
+CLASS 92 0="id" 1=28
+WIRE l #13 .0 #14 .0
+CLASS 92 0="T" 2="["
+WIRE l #13 .0 #15 .0
+CLASS 92 1="value"
+WIRE l #15 .0 #16 .0
+CLASS 92 1="options"
+WIRE l #15 .0 #17 .0
+CLASS 92 0="B" 2="["
+WIRE l #13 .0 #18 .0
+CLASS 92 1="value"
+WIRE l #18 .0 #19 .0
+CLASS 92 0="V" 2="["
+WIRE l #13 .0 #20 .0
+CLASS 92 1="change"
+WIRE l #20 .0 #21 .0
+main null "slider" 1
+CLASS 86 0="slider" 2="web" 3="UI"
+CLASS 87 0="slider.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="value" 1=0
+CLASS 89 0="min" 1=0
+CLASS 89 0="max" 1=100
+CLASS 89 0="cls" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="R" 1="change" 2="rlink"
+CLASS 88 0="T" 1="value" 2="var"
+CLASS 88 0="B" 1="value" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #13 .0
+CLASS 92 0="id" 1=42
+WIRE l #13 .0 #14 .0
+CLASS 92 0="T" 2="["
+WIRE l #13 .0 #15 .0
+CLASS 92 1="value"
+WIRE l #15 .0 #16 .0
+CLASS 92 0="B" 2="["
+WIRE l #13 .0 #17 .0
+CLASS 92 1="value"
+WIRE l #17 .0 #18 .0
+CLASS 92 0="V" 2="["
+WIRE l #13 .0 #19 .0
+CLASS 92 1="change"
+WIRE l #19 .0 #20 .0
+CLASS 92 0="extra" 1=true
+WIRE l #13 .0 #21 .0
+main null "statusbar" 1
+CLASS 86 0="statusbar" 1="ide.statusbar" 2="web" 3="Editor"
+CLASS 87 0="statusbar.js"
+CLASS 87 0="statusbar.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="left" 1=""
+CLASS 89 0="center" 1=""
+CLASS 89 0="right" 1=""
+CLASS 89 0="buttons" 2="["
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="R" 1="click" 2="rlink"
+main null "switch" 1
+CLASS 86 0="switch" 2="web" 3="UI"
+CLASS 87 0="switch.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="value" 1=false
+CLASS 89 0="cls" 1=""
+CLASS 89 0="text" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="R" 1="change" 2="rlink"
+CLASS 88 0="T" 1="value" 2="var"
+CLASS 88 0="B" 1="value" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #12 .0
+CLASS 92 0="id" 1=43
+WIRE l #12 .0 #13 .0
+CLASS 92 0="T" 2="["
+WIRE l #12 .0 #14 .0
+CLASS 92 1="value"
+WIRE l #14 .0 #15 .0
+CLASS 92 0="B" 2="["
+WIRE l #12 .0 #16 .0
+CLASS 92 1="value"
+WIRE l #16 .0 #17 .0
+CLASS 92 0="V" 2="["
+WIRE l #12 .0 #18 .0
+CLASS 92 1="change"
+WIRE l #18 .0 #19 .0
+CLASS 92 0="extra" 1=true
+WIRE l #12 .0 #20 .0
+main null "sysview" 1
+CLASS 86 0="sysview" 2="web" 3="UI"
+CLASS 87 0="sysview.js"
+CLASS 87 0="sysview.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="cls" 1=""
+CLASS 89 0="state" 1=""
+CLASS 89 0="load" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="set" 2="fn"
+CLASS 88 0="R" 1="open" 2="rlink"
+CLASS 88 0="T" 1="state" 2="var"
+CLASS 88 0="T" 1="load" 2="var"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #14 .0
+CLASS 92 0="id" 1=148
+WIRE l #14 .0 #15 .0
+CLASS 92 0="T" 2="["
+WIRE l #14 .0 #16 .0
+CLASS 92 1="state"
+WIRE l #16 .0 #17 .0
+CLASS 92 1="load"
+WIRE l #16 .0 #18 .0
+CLASS 92 0="V" 2="["
+WIRE l #14 .0 #19 .0
+CLASS 92 1="open"
+WIRE l #19 .0 #20 .0
+CLASS 92 0="extra" 1=true
+WIRE l #14 .0 #21 .0
+main null "tiles" 1
+CLASS 86 0="tiles" 2="web" 3="UI"
+CLASS 87 0="tiles.js"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="items" 1=""
+CLASS 89 0="cls" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="R" 1="pick" 2="rlink"
+CLASS 88 0="T" 1="items" 2="var"
+CLASS 88 0="B" 1="value" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #11 .0
+CLASS 92 0="id" 1=40
+WIRE l #11 .0 #12 .0
+CLASS 92 0="T" 2="["
+WIRE l #11 .0 #13 .0
+CLASS 92 1="items"
+WIRE l #13 .0 #14 .0
+CLASS 92 0="B" 2="["
+WIRE l #11 .0 #15 .0
+CLASS 92 1="value"
+WIRE l #15 .0 #16 .0
+CLASS 92 0="V" 2="["
+WIRE l #11 .0 #17 .0
+CLASS 92 1="pick"
+WIRE l #17 .0 #18 .0
+main null "toolbar" 1
+CLASS 86 0="toolbar" 1="ui.toolbar" 2="web" 3="UI"
+CLASS 87 0="toolbar.js"
+CLASS 87 0="toolbar.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="left" 1=null
+CLASS 89 0="center" 1=null
+CLASS 89 0="right" 1=null
+CLASS 89 0="center_align" 1="between"
+CLASS 88 0="L" 1="insert" 2="fn"
+main null "tree" 1
+CLASS 86 0="tree" 2="web" 3="UI"
+CLASS 87 0="tree.js"
+CLASS 87 0="tree.css"
+CLASS 87 0="edit.js" 1="lazy"
+CLASS 87 0="rights.js" 1="lazy"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="items" 1=""
+CLASS 89 0="mark" 1=""
+CLASS 89 0="bits" 1=""
+CLASS 89 0="cls" 1=""
+CLASS 89 0="title" 1=""
+CLASS 89 0="edit" 1=false
+CLASS 89 0="toggle" 1=false
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="R" 1="pick" 2="rlink"
+CLASS 88 0="R" 1="rename" 2="rlink"
+CLASS 88 0="R" 1="move" 2="rlink"
+CLASS 88 0="R" 1="add" 2="rlink"
+CLASS 88 0="R" 1="grant" 2="rlink"
+CLASS 88 0="T" 1="items" 2="var"
+CLASS 88 0="T" 1="mark" 2="var"
+CLASS 88 0="B" 1="value" 2="val"
+CLASS 88 0="B" 1="right" 2="val"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #25 .0
+CLASS 92 0="id" 1=46
+WIRE l #25 .0 #26 .0
+CLASS 92 0="T" 2="["
+WIRE l #25 .0 #27 .0
+CLASS 92 1="items"
+WIRE l #27 .0 #28 .0
+CLASS 92 1="mark"
+WIRE l #27 .0 #29 .0
+CLASS 92 0="B" 2="["
+WIRE l #25 .0 #30 .0
+CLASS 92 1="value"
+WIRE l #30 .0 #31 .0
+CLASS 92 1="right"
+WIRE l #30 .0 #32 .0
+CLASS 92 0="V" 2="["
+WIRE l #25 .0 #33 .0
+CLASS 92 1="pick"
+WIRE l #33 .0 #34 .0
+main null "wall" 1
+CLASS 86 0="wall" 2="web" 3="UI"
+CLASS 87 0="wall.js"
+CLASS 87 0="call.js" 1="lazy"
+CLASS 87 0="nodemcu32s.svg" 1="lazy"
+CLASS 87 0="wroom32.svg" 1="lazy"
+CLASS 87 0="rpi4b.svg" 1="lazy"
+CLASS 87 0="esp12f.svg" 1="lazy"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="store" 1="wall"
+CLASS 89 0="arts" 1="nodemcu32s;wroom32;rpi4b"
+CLASS 89 0="pick" 1=false
+CLASS 89 0="every" 1=300
+CLASS 89 0="tag" 1=""
+CLASS 89 0="link" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="T" 1="link" 2="var"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #18 .0
+CLASS 92 0="id" 1=189
+WIRE l #18 .0 #19 .0
+CLASS 92 0="T" 2="["
+WIRE l #18 .0 #20 .0
+CLASS 92 1="link"
+WIRE l #20 .0 #21 .0
+main null "window" 1
+CLASS 86 0="window" 1="ui.window" 2="web" 3="Editor"
+CLASS 87 0="window.js"
+CLASS 87 0="window.css"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="title" 1=""
+CLASS 89 0="mode" 1="tiles"
+CLASS 89 0="empty_text" 1=""
+CLASS 89 0="open" 1=true
+CLASS 89 0="overlay" 1=false
+CLASS 89 0="anchor_id" 1=null
+CLASS 89 0="close_outside" 1=false
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="setItems" 2="fn"
+CLASS 88 0="L" 1="setContent" 2="fn"
+CLASS 88 0="L" 1="open" 2="fn"
+CLASS 88 0="L" 1="close" 2="fn"
+CLASS 88 0="L" 1="toggle" 2="fn"
+CLASS 88 0="R" 1="pick" 2="rlink"
+CLASS 88 0="R" 1="close" 2="rlink"
+main null "windows" 1
+CLASS 86 0="windows" 2="web" 3="UI"
+CLASS 87 0="windows.js"
+CLASS 87 0="wboot.js"
+CLASS 87 0="wboot.js" 1="lazy"
+CLASS 89 0="main_id" 1=null
+CLASS 89 0="open" 1=""
+CLASS 88 0="L" 1="insert" 2="fn"
+CLASS 88 0="L" 1="update" 2="fn"
+CLASS 88 0="L" 1="open" 2="fn"
+CLASS 92 0="plc" 2="{"
+WIRE l #1 .0 #10 .0
+CLASS 92 0="id" 1=41
+WIRE l #10 .0 #11 .0

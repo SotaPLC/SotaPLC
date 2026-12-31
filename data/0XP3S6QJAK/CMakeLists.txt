@@ -1,0 +1,10 @@
+# ESP-IDF project of the NodeMCU ESP-32S board.
+cmake_minimum_required(VERSION 3.16)
+set(SOTA_ESP32 ${CMAKE_CURRENT_LIST_DIR}/../0V2AS5Z0B5)
+set(EXTRA_COMPONENT_DIRS ${SOTA_ESP32}/idf/sota)
+set(SDKCONFIG_DEFAULTS "${SOTA_ESP32}/idf/sdkconfig.defaults;${CMAKE_CURRENT_LIST_DIR}/sdkconfig.defaults")
+if(SOTA_VERSION)
+    set(PROJECT_VER "${SOTA_VERSION}")
+endif()
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(sota)

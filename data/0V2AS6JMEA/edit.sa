@@ -1,0 +1,31 @@
+CLASS desc 3="Device"
+CLASS field 0="Kp" 1="Kp — пропорційний" 2="text" 3="1" 4="Коефіцієнт П. Дробове число — через крапку чи кому: 0.35, 2,5."
+CLASS field 0="Ki" 1="Ki — інтегральний" 2="text" 3="0" 4="Коефіцієнт І: накопичення помилки за секунду (множиться на dt у секундах)."
+CLASS field 0="Kd" 1="Kd — диференційний" 2="text" 3="0" 4="Коефіцієнт Д: по швидкості зміни входу (ділиться на dt у секундах); зміна уставки стрибка не дає."
+CLASS field 0="dt" 1="dt — крок, мс" 2="number" 3=100 4="Як часто рахувати (і на скільки множити Ki та ділити Kd). Як у бібліотеці GyverPID — 100 мс." 5=10 6=60000
+CLASS field 0="Min" 1="Min — нижня межа виходу" 2="number" 3=0 4="Вихід і інтегральна складова не опускаються нижче." 5=-1000000 6=1000000
+CLASS field 0="Max" 1="Max — верхня межа виходу" 2="number" 3=255 4="Як у GyverPID — 255; для ШІМ (pwm.set) — 1023." 5=-1000000 6=1000000
+CLASS field 0="Reverse" 1="Reverse — зворотний напрямок" 2="boolean" 3=false 4="Більший вихід зменшує вхід (охолодження замість нагріву)."
+CLASS field 0="Mode" 1="Mode — режим П" 2="select" 3="error" 4="По помилці — звичайний ПІД; по швидкості (ON_RATE) — П рахується від зміни входу, без перерегулювання."
+CLASS variant 0="error" 1="по помилці (ON_ERROR)"
+WIRE l #9 .0 #10 .0
+CLASS variant 0="rate" 1="по швидкості (ON_RATE)"
+WIRE l #9 .0 #11 .0
+CLASS field 0="Setpoint" 1="Setpoint — уставка" 2="text" 3="0" 4="Бажане значення входу. Змінюється і наживо — точкою doSetpoint."
+CLASS field 0="Auto" 1="Auto — рахувати кожні dt" 2="boolean" 3=true 4="Так — подія onOutput кожні dt мс, щойно прийшов перший вхід; ні — лише за викликом doCompute."
+CLASS item 0="hidden" 2="["
+WIRE l #1 .0 #14 .0
+CLASS item 1="doCompute"
+WIRE l #14 .0 #15 .0
+CLASS item 1="doReset"
+WIRE l #14 .0 #16 .0
+CLASS item 0="debug" 2="{"
+WIRE l #1 .0 #17 .0
+CLASS item 0="values" 2="["
+WIRE l #17 .0 #18 .0
+CLASS item 1="Output"
+WIRE l #18 .0 #19 .0
+CLASS item 1="Input"
+WIRE l #18 .0 #20 .0
+CLASS item 0="level" 1=2
+WIRE l #1 .0 #21 .0
